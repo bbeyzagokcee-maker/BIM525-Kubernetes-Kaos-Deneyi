@@ -1,0 +1,8 @@
+# C2: C1 + 3 replika + PodDisruptionBudget + pod anti-affinity
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata: {name: pdb-${SERVICE}, namespace: sock-shop}
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels: {name: ${SERVICE}}

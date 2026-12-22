@@ -1,0 +1,20 @@
+{
+  "run_id": "sre-c1-chaosmesh-a9f1ec5cb9",
+  "index": 3,
+  "config": "C1",
+  "tool": "chaosmesh",
+  "rep": 1,
+  "service": "catalogue",
+  "rate": 50,
+  "baseline_s": 90,
+  "observe_s": 270,
+  "duration_s": 480,
+  "cooldown_s": 60,
+  "started": "2026-12-08T08:33:37.001210+00:00",
+  "status": "failed",
+  "trigger_epoch": 1796718922.535122,
+  "injection_epoch": 1796718922.0,
+  "target_pod": "catalogue-6864557c67-xstwd",
+  "error": "Command '['kubectl', '--context', 'kind-sre-lab', '-n', 'sock-shop', 'get', 'pods', '-l', 'name=catalogue', '-o', 'json']' timed out after 45 seconds",
+  "finished": "2026-12-08T08:39:30.367063+00:00"
+}

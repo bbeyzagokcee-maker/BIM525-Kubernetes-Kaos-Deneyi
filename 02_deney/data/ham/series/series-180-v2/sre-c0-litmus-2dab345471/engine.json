@@ -1,0 +1,75 @@
+{
+  "apiVersion": "litmuschaos.io/v1alpha1",
+  "kind": "ChaosEngine",
+  "metadata": {
+    "creationTimestamp": "2026-12-08T12:09:49Z",
+    "finalizers": [
+      "chaosengine.litmuschaos.io/finalizer"
+    ],
+    "generation": 38,
+    "name": "sre-c0-litmus-2dab345471",
+    "namespace": "sock-shop",
+    "resourceVersion": "203776",
+    "uid": "0be979f0-acd5-47c2-b173-58157f10c534"
+  },
+  "spec": {
+    "appinfo": {
+      "appkind": "deployment",
+      "applabel": "name=catalogue",
+      "appns": "sock-shop"
+    },
+    "chaosServiceAccount": "pod-delete-sa",
+    "components": {
+      "runner": {
+        "resources": {}
+      }
+    },
+    "engineState": "stop",
+    "experiments": [
+      {
+        "name": "pod-delete",
+        "spec": {
+          "components": {
+            "env": [
+              {
+                "name": "TOTAL_CHAOS_DURATION",
+                "value": "10"
+              },
+              {
+                "name": "CHAOS_INTERVAL",
+                "value": "10"
+              },
+              {
+                "name": "PODS_AFFECTED_PERC",
+                "value": "0"
+              },
+              {
+                "name": "FORCE",
+                "value": "true"
+              }
+            ],
+            "resources": {},
+            "statusCheckTimeouts": {
+              "delay": 2,
+              "timeout": 300
+            }
+          }
+        }
+      }
+    ],
+    "jobCleanUpPolicy": "retain"
+  },
+  "status": {
+    "engineStatus": "completed",
+    "experiments": [
+      {
+        "experimentPod": "pod-delete-tdlv81-ps2s5",
+        "lastUpdateTime": "2026-12-08T12:13:21Z",
+        "name": "pod-delete",
+        "runner": "sre-c0-litmus-2dab345471-runner",
+        "status": "Completed",
+        "verdict": "Pass"
+      }
+    ]
+  }
+}

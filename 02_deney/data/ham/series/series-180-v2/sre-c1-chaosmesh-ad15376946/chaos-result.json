@@ -1,0 +1,66 @@
+{
+  "apiVersion": "chaos-mesh.org/v1alpha1",
+  "kind": "PodChaos",
+  "metadata": {
+    "creationTimestamp": "2026-12-08T21:47:40Z",
+    "finalizers": [
+      "chaos-mesh/records"
+    ],
+    "generation": 6,
+    "name": "sre-c1-chaosmesh-ad15376946",
+    "namespace": "sock-shop",
+    "resourceVersion": "305148",
+    "uid": "54186e11-5380-441d-b053-b2c954ea8a0e"
+  },
+  "spec": {
+    "action": "pod-kill",
+    "mode": "one",
+    "selector": {
+      "labelSelectors": {
+        "name": "catalogue"
+      },
+      "namespaces": [
+        "sock-shop"
+      ]
+    }
+  },
+  "status": {
+    "conditions": [
+      {
+        "status": "False",
+        "type": "Paused"
+      },
+      {
+        "status": "True",
+        "type": "Selected"
+      },
+      {
+        "status": "True",
+        "type": "AllInjected"
+      },
+      {
+        "status": "False",
+        "type": "AllRecovered"
+      }
+    ],
+    "experiment": {
+      "containerRecords": [
+        {
+          "events": [
+            {
+              "operation": "Apply",
+              "timestamp": "2026-12-08T21:47:40Z",
+              "type": "Succeeded"
+            }
+          ],
+          "id": "sock-shop/catalogue-6864557c67-zjgdb",
+          "injectedCount": 1,
+          "phase": "Injected",
+          "recoveredCount": 0,
+          "selectorKey": "."
+        }
+      ],
+      "desiredPhase": "Run"
+    }
+  }
+}

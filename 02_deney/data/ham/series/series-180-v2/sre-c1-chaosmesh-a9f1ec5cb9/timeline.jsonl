@@ -1,0 +1,12 @@
+{"time": "2026-12-08T08:33:37.001476+00:00", "event": "configure"}
+{"time": "2026-12-08T08:33:47.253193+00:00", "event": "load_started", "epoch": 1796718827.2531872}
+{"time": "2026-12-08T08:34:17.273978+00:00", "event": "progress", "elapsed_s": 30.0}
+{"time": "2026-12-08T08:34:47.619897+00:00", "event": "progress", "elapsed_s": 60.4}
+{"time": "2026-12-08T08:35:17.983972+00:00", "event": "progress", "elapsed_s": 90.7}
+{"time": "2026-12-08T08:35:22.535132+00:00", "event": "trigger_requested", "epoch": 1796718922.535122}
+{"time": "2026-12-08T08:35:24.367776+00:00", "event": "injection_confirmed", "epoch": 1796718922.0, "target": "catalogue-6864557c67-xstwd"}
+{"time": "2026-12-08T08:35:48.246570+00:00", "event": "progress", "elapsed_s": 121.0}
+{"time": "2026-12-08T08:36:18.607108+00:00", "event": "progress", "elapsed_s": 151.4}
+{"time": "2026-12-08T08:36:49.019455+00:00", "event": "progress", "elapsed_s": 181.8}
+{"time": "2026-12-08T08:37:19.416757+00:00", "event": "progress", "elapsed_s": 212.2}
+{"time": "2026-12-08T08:38:31.559122+00:00", "event": "failed", "error": "Command '['kubectl', '--context', 'kind-sre-lab', '-n', 'sock-shop', 'get', 'pods', '-l', 'name=catalogue', '-o', 'json']' timed out after 45 seconds"}

@@ -1,0 +1,18 @@
+{
+  "planned": 180,
+  "valid_records": 180,
+  "failed_records": 1,
+  "audit_pass": 180,
+  "audit_fail": 0,
+  "runs_with_warnings": 0,
+  "missing_indices": [],
+  "changed_sources": [],
+  "groups": {
+    "C1/litmus": 30,
+    "C0/litmus": 30,
+    "C1/chaosmesh": 30,
+    "C2/chaosmesh": 30,
+    "C0/chaosmesh": 30,
+    "C2/litmus": 30
+  }
+}

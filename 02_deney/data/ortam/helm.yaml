@@ -1,0 +1,21 @@
+- app_version: 3.31.0
+  chart: litmus-core-3.31.1
+  name: chaos-core
+  namespace: litmus
+  revision: "1"
+  status: deployed
+  updated: 2026-12-07 19:04:52.917498837 +0300 +03
+- app_version: 2.8.9
+  chart: chaos-mesh-2.8.9
+  name: chaos-mesh
+  namespace: chaos-mesh
+  revision: "1"
+  status: deployed
+  updated: 2026-12-07 18:55:16.730145349 +0300 +03
+- app_version: v0.95.2
+  chart: kube-prometheus-stack-94.5.0
+  name: monitor
+  namespace: monitoring
+  revision: "1"
+  status: deployed
+  updated: 2026-12-07 19:11:35.885975162 +0300 +03

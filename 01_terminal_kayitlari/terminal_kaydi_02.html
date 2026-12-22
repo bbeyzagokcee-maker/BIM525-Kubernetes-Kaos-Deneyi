@@ -1,0 +1,450 @@
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:56:51)──> kubectl -n chaos-mesh get pods -o wide                                                                                                                  ──(Mon,Dec07)─┘
+kubectl get crd | grep chaos-mesh
+helm list -n chaos-mesh
+kubectl -n sock-shop get pods
+NAME                                        READY   STATUS    RESTARTS      AGE   IP           NODE              NOMINATED NODE   READINESS GATES
+chaos-controller-manager-785cc9467b-8kvhz   0/1     Error     3 (58s ago)   95s   10.244.1.7   sre-lab-worker    <none>           <none>
+chaos-controller-manager-785cc9467b-pmdsn   0/1     Error     3 (46s ago)   95s   10.244.3.6   sre-lab-worker3   <none>           <none>
+chaos-controller-manager-785cc9467b-xw2p7   0/1     Error     3 (58s ago)   95s   10.244.2.7   sre-lab-worker2   <none>           <none>
+chaos-daemon-f8tsr                          1/1     Running   0             95s   10.244.2.8   sre-lab-worker2   <none>           <none>
+chaos-daemon-slhkt                          1/1     Running   0             95s   10.244.1.8   sre-lab-worker    <none>           <none>
+chaos-daemon-ws28t                          1/1     Running   0             95s   10.244.3.9   sre-lab-worker3   <none>           <none>
+chaos-dashboard-c6f55b657-4bk74             1/1     Running   0             95s   10.244.3.8   sre-lab-worker3   <none>           <none>
+chaos-dns-server-c65b54d65-kdmwq            1/1     Running   0             95s   10.244.3.7   sre-lab-worker3   <none>           <none>
+awschaos.chaos-mesh.org               Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+azurechaos.chaos-mesh.org             Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+blockchaos.chaos-mesh.org             Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+dnschaos.chaos-mesh.org               Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+gcpchaos.chaos-mesh.org               Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+httpchaos.chaos-mesh.org              Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+iochaos.chaos-mesh.org                Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+jvmchaos.chaos-mesh.org               Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+kernelchaos.chaos-mesh.org            Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+networkchaos.chaos-mesh.org           Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+physicalmachinechaos.chaos-mesh.org   Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+physicalmachines.chaos-mesh.org       Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+podchaos.chaos-mesh.org               Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+podhttpchaos.chaos-mesh.org           Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+podiochaos.chaos-mesh.org             Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+podnetworkchaos.chaos-mesh.org        Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+remoteclusters.chaos-mesh.org         Cluster      v1alpha1(storage)   2026-12-07T15:55:14Z
+schedules.chaos-mesh.org              Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+statuschecks.chaos-mesh.org           Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+stresschaos.chaos-mesh.org            Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+timechaos.chaos-mesh.org              Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+workflownodes.chaos-mesh.org          Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+workflows.chaos-mesh.org              Namespaced   v1alpha1(storage)   2026-12-07T15:55:14Z
+NAME	NAMESPACE	REVISION	UPDATED	STATUS	CHART	APP VERSION
+NAME                           READY   STATUS    RESTARTS   AGE
+carts-646ffcc468-kxkbz         1/1     Running   0          7m29s
+carts-db-6b5c4f9b7b-bgrd4      1/1     Running   0          7m29s
+catalogue-84684449c7-wttff     1/1     Running   0          7m29s
+catalogue-db-668b5dc99-bq7vt   1/1     Running   0          7m29s
+front-end-77cc765bc6-qbc9m     1/1     Running   0          7m29s
+orders-598cf54b9d-5zw7n        1/1     Running   0          7m29s
+orders-db-687688744-lnqtl      1/1     Running   0          7m29s
+payment-7885b8cd56-894qc       1/1     Running   0          7m28s
+queue-master-b6474cd74-qtpzz   1/1     Running   0          7m28s
+rabbitmq-84846cbc5-rlvpf       2/2     Running   0          7m28s
+session-db-694bffc856-2rjjh    1/1     Running   0          7m28s
+shipping-67ccfc9d88-ptcd4      1/1     Running   0          7m28s
+user-64bbcfc798-xkwtv          1/1     Running   0          7m28s
+user-db-5457d4bc74-cpl76       1/1     Running   0          7m28s
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:56:53)──> kubectl -n chaos-mesh logs \                                                                                                                            ──(Mon,Dec07)─┘
+  chaos-controller-manager-785cc9467b-8kvhz \
+  --previous --tail=80
+
+sysctl fs.inotify.max_user_instances
+sysctl fs.inotify.max_user_watches
+
+helm list -n chaos-mesh --all
+unable to retrieve container logs for containerd://9a90090b978e35fab3b96303e7474e2980f9b60755e3967637591ec76ffc7407fs.inotify.max_user_instances = 128
+fs.inotify.max_user_watches = 65536
+NAME      	NAMESPACE 	REVISION	UPDATED                                	STATUS         	CHART           	APP VERSION
+chaos-mesh	chaos-mesh	1       	2026-12-07 18:55:16.730145349 +0300 +03	pending-install	chaos-mesh-2.8.9	2.8.9      
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:57:21)──> sudo sysctl -w fs.inotify.max_user_instances=1024                                                                                                       ──(Mon,Dec07)─┘
+sudo sysctl -w fs.inotify.max_user_watches=524288
+fs.inotify.max_user_instances = 1024
+fs.inotify.max_user_watches = 524288
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:57:39)──> kubectl -n chaos-mesh rollout restart deployment/chaos-controller-manager                                                                               ──(Mon,Dec07)─┘
+
+kubectl -n chaos-mesh rollout status deployment/chaos-controller-manager --timeout=120s
+deployment.apps/chaos-controller-manager restarted
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 2 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 2 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 2 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 2 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 2 out of 3 new replicas have been updated...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "chaos-controller-manager" rollout to finish: 1 old replicas are pending termination...
+deployment "chaos-controller-manager" successfully rolled out
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:57:45)──> kubectl -n chaos-mesh get pods                                                                                                                          ──(Mon,Dec07)─┘
+helm list -n chaos-mesh --all
+NAME                                       READY   STATUS    RESTARTS   AGE
+chaos-controller-manager-6b6769cb6-j5w9b   1/1     Running   0          9s
+chaos-controller-manager-6b6769cb6-qddhh   1/1     Running   0          9s
+chaos-controller-manager-6b6769cb6-x96h2   1/1     Running   0          10s
+chaos-daemon-f8tsr                         1/1     Running   0          2m36s
+chaos-daemon-slhkt                         1/1     Running   0          2m36s
+chaos-daemon-ws28t                         1/1     Running   0          2m36s
+chaos-dashboard-c6f55b657-4bk74            1/1     Running   0          2m36s
+chaos-dns-server-c65b54d65-kdmwq           1/1     Running   0          2m36s
+NAME      	NAMESPACE 	REVISION	UPDATED                                	STATUS  	CHART           	APP VERSION
+chaos-mesh	chaos-mesh	1       	2026-12-07 18:55:16.730145349 +0300 +03	deployed	chaos-mesh-2.8.9	2.8.9      
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:57:53)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:13)──> kubectl -n chaos-mesh patch svc chaos-dashboard \                                                                                                       ──(Mon,Dec07)─┘
+  -p '{"spec":{"type":"NodePort"}}'
+service/chaos-dashboard patched (no change)
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:14)──> kubectl -n chaos-mesh get svc chaos-dashboard                                                                                                           ──(Mon,Dec07)─┘
+NAME              TYPE       CLUSTER-IP     EXTERNAL-IP   PORT(S)                         AGE
+chaos-dashboard   NodePort   10.96.30.196   <none>        2333:31050/TCP,2334:31556/TCP   4m1s
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:18)──> kubectl -n chaos-mesh patch svc chaos-dashboard \                                                                                                       ──(Mon,Dec07)─┘
+  --type=json \
+  -p='[{"op":"add","path":"/spec/ports/0/nodePort","value":32333}]'
+service/chaos-dashboard patched
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(18:59:21)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──>                                                                                                                                                         ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(19:04:56)──> kubectl -n sock-shop get pods \                                                                                                                         ──(Mon,Dec07)─┘
+  -l name=catalogue -w | tee data/pilot/pod-watch.log
+NAME                         READY   STATUS    RESTARTS   AGE
+catalogue-84684449c7-wttff   1/1     Running   0          36m
+catalogue-84684449c7-wttff   1/1     Terminating   0          37m
+catalogue-84684449c7-wttff   1/1     Terminating   0          37m
+catalogue-84684449c7-dkm4t   0/1     Pending       0          0s
+catalogue-84684449c7-dkm4t   0/1     Pending       0          0s
+catalogue-84684449c7-dkm4t   0/1     ContainerCreating   0          0s
+catalogue-84684449c7-dkm4t   0/1     ContainerCreating   0          1s
+catalogue-84684449c7-dkm4t   0/1     Running             0          4s
+catalogue-84684449c7-dkm4t   0/1     Running             0          67s
+catalogue-84684449c7-dkm4t   1/1     Running             0          3m5s
+catalogue-6864557c67-k84gz   0/1     Pending             0          0s
+catalogue-6864557c67-k84gz   0/1     Pending             0          0s
+catalogue-6864557c67-k84gz   0/1     ContainerCreating   0          0s
+catalogue-6864557c67-k84gz   0/1     ContainerCreating   0          1s
+catalogue-6864557c67-k84gz   0/1     Running             0          4s
+catalogue-6864557c67-k84gz   1/1     Running             0          9s
+catalogue-6864557c67-k84gz   1/1     Running             0          9s
+catalogue-84684449c7-dkm4t   1/1     Terminating         0          12m
+catalogue-84684449c7-dkm4t   1/1     Terminating         0          12m
+catalogue-84684449c7-dkm4t   0/1     Completed           0          12m
+catalogue-84684449c7-dkm4t   0/1     Completed           0          12m
+catalogue-84684449c7-dkm4t   0/1     Completed           0          12m
+catalogue-84684449c7-dkm4t   0/1     Completed           0          12m
+catalogue-6864557c67-k84gz   1/1     Terminating         0          117s
+catalogue-6864557c67-k84gz   1/1     Terminating         0          117s
+catalogue-6864557c67-nchq4   0/1     Pending             0          0s
+catalogue-6864557c67-nchq4   0/1     Pending             0          0s
+catalogue-6864557c67-nchq4   0/1     ContainerCreating   0          0s
+catalogue-6864557c67-nchq4   0/1     ContainerCreating   0          1s
+catalogue-6864557c67-nchq4   0/1     Running             0          1s
+catalogue-6864557c67-nchq4   1/1     Running             0          7s
+catalogue-6864557c67-nchq4   1/1     Running             0          7s
+catalogue-6864557c67-qh7zr   0/1     Pending             0          0s
+catalogue-6864557c67-7pwf8   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-2wphx   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-2wphx   0/1     Pending             0          0s
+catalogue-6864557c67-7pwf8   0/1     Pending             0          0s
+catalogue-6864557c67-qh7zr   0/1     Pending             0          0s
+catalogue-6864557c67-7pwf8   0/1     ContainerCreating   0          0s
+catalogue-6864557c67-qh7zr   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-2wphx   0/1     ContainerCreating   0          0s
+catalogue-6864557c67-qh7zr   0/1     ContainerCreating   0          1s
+catalogue-78fdb4dcfd-2wphx   0/1     ContainerCreating   0          1s
+catalogue-6864557c67-7pwf8   0/1     ContainerCreating   0          1s
+catalogue-6864557c67-7pwf8   0/1     Running             0          1s
+catalogue-78fdb4dcfd-2wphx   0/1     Running             0          1s
+catalogue-6864557c67-qh7zr   0/1     Running             0          1s
+catalogue-6864557c67-7pwf8   1/1     Running             0          6s
+catalogue-6864557c67-7pwf8   1/1     Running             0          6s
+catalogue-78fdb4dcfd-2wphx   1/1     Running             0          7s
+catalogue-6864557c67-qh7zr   1/1     Running             0          7s
+catalogue-78fdb4dcfd-2wphx   1/1     Running             0          7s
+catalogue-6864557c67-qh7zr   1/1     Running             0          7s
+catalogue-6864557c67-nchq4   1/1     Terminating         0          4m58s
+catalogue-78fdb4dcfd-fxhqd   0/1     Pending             0          0s
+catalogue-6864557c67-nchq4   1/1     Terminating         0          4m58s
+catalogue-78fdb4dcfd-fxhqd   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-fxhqd   0/1     ContainerCreating   0          0s
+catalogue-6864557c67-nchq4   0/1     Completed           0          4m59s
+catalogue-78fdb4dcfd-fxhqd   0/1     ContainerCreating   0          1s
+catalogue-78fdb4dcfd-fxhqd   0/1     Running             0          1s
+catalogue-6864557c67-nchq4   0/1     Completed           0          4m59s
+catalogue-6864557c67-nchq4   0/1     Completed           0          4m59s
+catalogue-6864557c67-nchq4   0/1     Completed           0          4m59s
+catalogue-78fdb4dcfd-fxhqd   1/1     Running             0          6s
+catalogue-78fdb4dcfd-fxhqd   1/1     Running             0          6s
+catalogue-6864557c67-7pwf8   1/1     Terminating         0          13s
+catalogue-6864557c67-7pwf8   1/1     Terminating         0          13s
+catalogue-78fdb4dcfd-t4szs   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-t4szs   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-t4szs   0/1     ContainerCreating   0          0s
+catalogue-6864557c67-7pwf8   0/1     Completed           0          13s
+catalogue-78fdb4dcfd-t4szs   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-t4szs   0/1     Running             0          0s
+catalogue-6864557c67-7pwf8   0/1     Completed           0          14s
+catalogue-6864557c67-7pwf8   0/1     Completed           0          14s
+catalogue-78fdb4dcfd-t4szs   1/1     Running             0          6s
+catalogue-78fdb4dcfd-t4szs   1/1     Running             0          6s
+catalogue-6864557c67-qh7zr   1/1     Terminating         0          19s
+catalogue-6864557c67-qh7zr   1/1     Terminating         0          19s
+catalogue-6864557c67-qh7zr   0/1     Completed           0          20s
+catalogue-6864557c67-qh7zr   0/1     Completed           0          20s
+catalogue-6864557c67-qh7zr   0/1     Completed           0          20s
+catalogue-6864557c67-qh7zr   0/1     Completed           0          20s
+catalogue-78fdb4dcfd-fxhqd   1/1     Terminating         0          103s
+catalogue-78fdb4dcfd-fxhqd   1/1     Terminating         0          103s
+catalogue-78fdb4dcfd-46hhl   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-46hhl   0/1     Pending             0          0s
+catalogue-78fdb4dcfd-46hhl   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-46hhl   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-46hhl   0/1     Running             0          0s
+catalogue-78fdb4dcfd-46hhl   1/1     Running             0          5s
+catalogue-78fdb4dcfd-46hhl   1/1     Running             0          5s
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:18:44)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:23:45)──> kubectl -n sock-shop get pods -l name=catalogue -w                                                                                   ──(Mon,Dec07)─┘
+NAME                         READY   STATUS    RESTARTS   AGE
+catalogue-78fdb4dcfd-2wphx   1/1     Running   0          38m
+catalogue-78fdb4dcfd-46hhl   1/1     Running   0          36m
+catalogue-78fdb4dcfd-t4szs   1/1     Running   0          38m
+^C%                                                                                                                                                                  ┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:25:42)──> kubectl -n sock-shop get chaosengine                                                                                             1 ↵ ──(Mon,Dec07)─┘
+kubectl -n sock-shop get chaosresult
+kubectl -n sock-shop get pods -o wide
+NAME                     AGE
+litmus-catalogue-pilot   23s
+No resources found in sock-shop namespace.
+NAME                            READY   STATUS              RESTARTS   AGE   IP            NODE              NOMINATED NODE   READINESS GATES
+carts-646ffcc468-kxkbz          1/1     Running             0          96m   10.244.2.2    sre-lab-worker2   <none>           <none>
+carts-db-6b5c4f9b7b-bgrd4       1/1     Running             0          96m   10.244.3.2    sre-lab-worker3   <none>           <none>
+catalogue-78fdb4dcfd-2wphx      1/1     Running             0          40m   10.244.2.13   sre-lab-worker2   <none>           <none>
+catalogue-78fdb4dcfd-46hhl      1/1     Running             0          38m   10.244.3.17   sre-lab-worker3   <none>           <none>
+catalogue-78fdb4dcfd-t4szs      1/1     Running             0          40m   10.244.1.15   sre-lab-worker    <none>           <none>
+catalogue-db-668b5dc99-bq7vt    1/1     Running             0          96m   10.244.1.2    sre-lab-worker    <none>           <none>
+front-end-77cc765bc6-qbc9m      1/1     Running             0          96m   10.244.3.4    sre-lab-worker3   <none>           <none>
+litmus-catalogue-pilot-runner   1/1     Running             0          23s   10.244.2.14   sre-lab-worker2   <none>           <none>
+orders-598cf54b9d-5zw7n         1/1     Running             0          96m   10.244.2.3    sre-lab-worker2   <none>           <none>
+orders-db-687688744-lnqtl       1/1     Running             0          96m   10.244.2.4    sre-lab-worker2   <none>           <none>
+payment-7885b8cd56-894qc        1/1     Running             0          96m   10.244.1.3    sre-lab-worker    <none>           <none>
+pod-delete-en0u5w-w74zj         0/1     ContainerCreating   0          14s   <none>        sre-lab-worker2   <none>           <none>
+queue-master-b6474cd74-qtpzz    1/1     Running             0          96m   10.244.1.4    sre-lab-worker    <none>           <none>
+rabbitmq-84846cbc5-rlvpf        2/2     Running             0          96m   10.244.2.5    sre-lab-worker2   <none>           <none>
+session-db-694bffc856-2rjjh     1/1     Running             0          96m   10.244.2.6    sre-lab-worker2   <none>           <none>
+shipping-67ccfc9d88-ptcd4       1/1     Running             0          96m   10.244.3.5    sre-lab-worker3   <none>           <none>
+user-64bbcfc798-xkwtv           1/1     Running             0          96m   10.244.1.5    sre-lab-worker    <none>           <none>
+user-db-5457d4bc74-cpl76        1/1     Running             0          96m   10.244.1.6    sre-lab-worker    <none>           <none>
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:25:43)──> kubectl -n sock-shop get chaosresult -w                                                                                              ──(Mon,Dec07)─┘
+NAME                                AGE
+litmus-catalogue-pilot-pod-delete   0s
+^C%                                                                                                                                                                  ┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:26:17)──> kubectl -n sock-shop get chaosresult \                                                                                           1 ↵ ──(Mon,Dec07)─┘
+  -o custom-columns='NAME:.metadata.name,PHASE:.status.experimentStatus.phase,VERDICT:.status.experimentStatus.verdict'
+NAME                                PHASE     VERDICT
+litmus-catalogue-pilot-pod-delete   Running   Awaited
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:26:18)──> kubectl -n sock-shop logs job/pod-delete-en0u5w --tail=60                                                                            ──(Mon,Dec07)─┘
+
+kubectl -n sock-shop get pods -l name=catalogue -o wide
+time="2026-12-07T17:25:51Z" level=info msg="Experiment Name: pod-delete"
+time="2026-12-07T17:25:51Z" level=info msg="[PreReq]: Getting the ENV for the pod-delete experiment"
+time="2026-12-07T17:25:53Z" level=info msg="[PreReq]: Updating the chaos result of pod-delete experiment (SOT)"
+time="2026-12-07T17:25:59Z" level=info msg="The application information is as follows" Targets="[{namespace: sock-shop, kind: deployment, labels: [name=catalogue]}]" Chaos Duration=10
+time="2026-12-07T17:25:59Z" level=info msg="[Info]: The chaos tunables are:" Sequence=parallel PodsAffectedPerc=0
+time="2026-12-07T17:25:59Z" level=info msg="[Chaos]:Number of pods targeted: 1"
+time="2026-12-07T17:25:59Z" level=info msg="Target pods list for chaos, [catalogue-78fdb4dcfd-46hhl]"
+time="2026-12-07T17:25:59Z" level=info msg="[Info]: Killing the following pods" PodName=catalogue-78fdb4dcfd-46hhl
+time="2026-12-07T17:25:59Z" level=info msg="[Wait]: Wait for the chaos interval 10s"
+time="2026-12-07T17:26:09Z" level=info msg="[Status]: Verification for the recreation of application pod"
+time="2026-12-07T17:26:12Z" level=info msg="[Status]: Checking whether application containers are in ready state"
+time="2026-12-07T17:26:12Z" level=info msg="[Status]: The Container status are as follows" Pod=catalogue-78fdb4dcfd-2wphx Readiness=true container=catalogue
+time="2026-12-07T17:26:14Z" level=info msg="[Status]: Checking whether application pods are in running state"
+time="2026-12-07T17:26:14Z" level=info msg="[Status]: The status of Pods are as follows" Status=Running Pod=catalogue-78fdb4dcfd-2wphx
+time="2026-12-07T17:26:16Z" level=info msg="[Status]: Checking whether application containers are in ready state"
+time="2026-12-07T17:26:16Z" level=info msg="[Status]: The Container status are as follows" container=catalogue Pod=catalogue-78fdb4dcfd-5vxmh Readiness=true
+time="2026-12-07T17:26:18Z" level=info msg="[Status]: Checking whether application pods are in running state"
+time="2026-12-07T17:26:18Z" level=info msg="[Status]: The status of Pods are as follows" Pod=catalogue-78fdb4dcfd-5vxmh Status=Running
+time="2026-12-07T17:26:20Z" level=info msg="[Status]: Checking whether application containers are in ready state"
+time="2026-12-07T17:26:20Z" level=info msg="[Status]: The Container status are as follows" Readiness=true container=catalogue Pod=catalogue-78fdb4dcfd-t4szs
+time="2026-12-07T17:26:22Z" level=info msg="[Status]: Checking whether application pods are in running state"
+time="2026-12-07T17:26:22Z" level=info msg="[Status]: The status of Pods are as follows" Pod=catalogue-78fdb4dcfd-t4szs Status=Running
+time="2026-12-07T17:26:24Z" level=info msg="[Completion]: pod-delete chaos is done"
+time="2026-12-07T17:26:24Z" level=info msg="[Confirmation]: pod-delete chaos has been injected successfully"
+time="2026-12-07T17:26:24Z" level=info msg="[The End]: Updating the chaos result of pod-delete experiment (EOT)"
+NAME                         READY   STATUS    RESTARTS   AGE   IP            NODE              NOMINATED NODE   READINESS GATES
+catalogue-78fdb4dcfd-2wphx   1/1     Running   0          40m   10.244.2.13   sre-lab-worker2   <none>           <none>
+catalogue-78fdb4dcfd-5vxmh   1/1     Running   0          26s   10.244.3.18   sre-lab-worker3   <none>           <none>
+catalogue-78fdb4dcfd-t4szs   1/1     Running   0          40m   10.244.1.15   sre-lab-worker    <none>           <none>
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:26:25)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:26:56)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:26:56)──>                                                                                                                                      ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:26:57)──> kubectl -n sock-shop get chaosresult -w                                                                                              ──(Mon,Dec07)─┘
+NAME                                AGE
+litmus-catalogue-pilot-pod-delete   61s
+^C%                                                                                                                                                                  ┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(20:27:00)──> kubectl -n sock-shop get pods -l name=catalogue -w                                                                               1 ↵ ──(Mon,Dec07)─┘
+NAME                         READY   STATUS    RESTARTS   AGE
+catalogue-78fdb4dcfd-2wphx   1/1     Running   0          41m
+catalogue-78fdb4dcfd-5vxmh   1/1     Running   0          68s
+catalogue-78fdb4dcfd-t4szs   1/1     Running   0          41m
+catalogue-78fdb4dcfd-t4szs   1/1     Terminating   0          64m
+catalogue-78fdb4dcfd-t4szs   1/1     Terminating   0          64m
+catalogue-78fdb4dcfd-57vms   0/1     Pending       0          0s
+catalogue-78fdb4dcfd-57vms   0/1     Pending       0          0s
+catalogue-78fdb4dcfd-57vms   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-57vms   0/1     ContainerCreating   0          1s
+catalogue-78fdb4dcfd-57vms   0/1     Running             0          1s
+catalogue-78fdb4dcfd-57vms   1/1     Running             0          6s
+catalogue-78fdb4dcfd-57vms   1/1     Running             0          6s
+catalogue-74c5dfc6d8-cpphj   0/1     Pending             0          0s
+catalogue-74c5dfc6d8-cpphj   0/1     Pending             0          0s
+catalogue-74c5dfc6d8-cpphj   0/1     ContainerCreating   0          0s
+catalogue-74c5dfc6d8-cpphj   0/1     ContainerCreating   0          1s
+catalogue-74c5dfc6d8-cpphj   0/1     Running             0          1s
+catalogue-74c5dfc6d8-cpphj   1/1     Running             0          6s
+catalogue-74c5dfc6d8-cpphj   1/1     Running             0          6s
+catalogue-78fdb4dcfd-2wphx   1/1     Terminating         0          78m
+catalogue-78fdb4dcfd-2wphx   1/1     Terminating         0          78m
+catalogue-74c5dfc6d8-s6tkp   0/1     Pending             0          0s
+catalogue-74c5dfc6d8-s6tkp   0/1     Pending             0          0s
+catalogue-74c5dfc6d8-s6tkp   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-2wphx   0/1     Completed           0          78m
+catalogue-74c5dfc6d8-s6tkp   0/1     ContainerCreating   0          0s
+catalogue-74c5dfc6d8-s6tkp   0/1     Running             0          0s
+catalogue-78fdb4dcfd-2wphx   0/1     Completed           0          78m
+catalogue-78fdb4dcfd-2wphx   0/1     Completed           0          78m
+catalogue-78fdb4dcfd-2wphx   0/1     Completed           0          78m
+catalogue-74c5dfc6d8-s6tkp   1/1     Running             0          5s
+catalogue-74c5dfc6d8-s6tkp   1/1     Running             0          5s
+catalogue-78fdb4dcfd-5vxmh   1/1     Terminating         0          38m
+catalogue-78fdb4dcfd-5vxmh   1/1     Terminating         0          38m
+catalogue-74c5dfc6d8-r6lzq   0/1     Pending             0          0s
+catalogue-74c5dfc6d8-r6lzq   0/1     Pending             0          0s
+catalogue-74c5dfc6d8-r6lzq   0/1     ContainerCreating   0          0s
+catalogue-78fdb4dcfd-5vxmh   0/1     Completed           0          38m
+catalogue-74c5dfc6d8-r6lzq   0/1     ContainerCreating   0          1s
+catalogue-74c5dfc6d8-r6lzq   0/1     Running             0          1s
+catalogue-78fdb4dcfd-5vxmh   0/1     Completed           0          38m
+catalogue-78fdb4dcfd-5vxmh   0/1     Completed           0          38m
+catalogue-74c5dfc6d8-r6lzq   1/1     Running             0          6s
+catalogue-74c5dfc6d8-r6lzq   1/1     Running             0          6s
+catalogue-78fdb4dcfd-57vms   1/1     Terminating         0          13m
+catalogue-78fdb4dcfd-57vms   1/1     Terminating         0          13m
+catalogue-78fdb4dcfd-57vms   0/1     Completed           0          13m
+catalogue-78fdb4dcfd-57vms   0/1     Completed           0          13m
+catalogue-78fdb4dcfd-57vms   0/1     Completed           0          13m
+catalogue-74c5dfc6d8-r6lzq   1/1     Terminating         0          79s
+catalogue-74c5dfc6d8-s6tkp   1/1     Terminating         0          84s
+catalogue-74c5dfc6d8-s6tkp   1/1     Terminating         0          84s
+catalogue-74c5dfc6d8-r6lzq   1/1     Terminating         0          79s
+catalogue-84684449c7-fgzkj   0/1     Pending             0          0s
+catalogue-84684449c7-fgzkj   0/1     Pending             0          0s
+catalogue-84684449c7-fgzkj   0/1     ContainerCreating   0          0s
+catalogue-74c5dfc6d8-s6tkp   0/1     Completed           0          84s
+catalogue-74c5dfc6d8-r6lzq   0/1     Completed           0          79s
+catalogue-84684449c7-fgzkj   0/1     ContainerCreating   0          0s
+catalogue-74c5dfc6d8-r6lzq   0/1     Completed           0          79s
+catalogue-74c5dfc6d8-r6lzq   0/1     Completed           0          79s
+catalogue-84684449c7-fgzkj   0/1     Running             0          0s
+catalogue-74c5dfc6d8-s6tkp   0/1     Completed           0          85s
+catalogue-74c5dfc6d8-s6tkp   0/1     Completed           0          85s
+catalogue-84684449c7-fgzkj   0/1     Running             0          73s
+catalogue-84684449c7-fgzkj   1/1     Running             0          3m
+catalogue-74c5dfc6d8-cpphj   1/1     Terminating         0          4m30s
+catalogue-74c5dfc6d8-cpphj   1/1     Terminating         0          4m30s
+catalogue-74c5dfc6d8-cpphj   0/1     Completed           0          4m30s
+catalogue-74c5dfc6d8-cpphj   0/1     Completed           0          4m30s
+catalogue-74c5dfc6d8-cpphj   0/1     Completed           0          4m30s
+┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/3)─┐
+└─(21:29:25)──>                   

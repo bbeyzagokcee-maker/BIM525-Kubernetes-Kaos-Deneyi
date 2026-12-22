@@ -1,0 +1,1 @@
+{"time": "2026-12-08T07:24:31.611824+00:00", "index": 2, "failed_run_id": "sre-c0-litmus-44105e00a4", "error": "Incomplete observation or dropped iterations: baseline=4500, post=13499, dropped=1", "retry": 1, "max_retries": 3, "cooldown_s": 60}

@@ -1,0 +1,14 @@
+# Chaos Mesh PodChaos: tek pod'u anında sonlandırır (gracePeriod: 0)
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PodChaos
+metadata:
+  name: kill-catalogue
+  namespace: sock-shop
+spec:
+  action: pod-kill
+  mode: one            # seçilen pod'lar arasından rastgele 1 tane
+  gracePeriod: 0
+  selector:
+    namespaces: [sock-shop]
+    labelSelectors:
+      name: catalogue

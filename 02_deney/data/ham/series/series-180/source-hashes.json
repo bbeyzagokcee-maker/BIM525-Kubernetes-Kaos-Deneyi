@@ -1,0 +1,9 @@
+{
+  "scripts/run_experiment.py": "2f9a9cb522c3e1847ae3479f600e3978fcfa7d99f2697181a8587f07b117f686",
+  "scripts/apply_config.sh": "5d8ded15805074d305a3cd9daaf64108934cb8ab63a3d3cc6e58cbbb21d84b0d",
+  "load/k6.js": "eead8987ec99c77f1085ccb3bde7a32345356d109cbf00dbe69713e8bb3596be",
+  "k8s/catalogue-db-fix.yaml": "6084290443405142a80dacf0188275711c9173d4318ac880df02cac76f5c3ce4",
+  "k8s/baseline/catalogue-C0.json": "8ed9ef646c28eb4db34b49aae8eb1945fc1cba1a2ed87800f9345bb6a747a9e2",
+  "k8s/baseline/catalogue-C1.json": "ac77f0fdd3ebe9c287d52d879eb1535473d676c65fe849925ef819e930bcaa2c",
+  "k8s/baseline/catalogue-C2.json": "3583a6c11f9c32187434de1f5a41a01b6de5a721eb0b8f4e6c147b7914ce8fba"
+}

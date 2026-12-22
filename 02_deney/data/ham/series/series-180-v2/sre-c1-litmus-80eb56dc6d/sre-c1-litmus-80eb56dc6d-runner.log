@@ -1,0 +1,9 @@
+W1209 09:23:02.450253       1 client_config.go:615] Neither --kubeconfig nor --master was specified.  Using the inClusterConfig.  This might not work.
+time="2026-12-09T09:23:02Z" level=info msg="Experiments details are as follows" Service Account Name=pod-delete-sa Engine Namespace=sock-shop Experiments List="[pod-delete]" Engine Name=sre-c1-litmus-80eb56dc6d Targets="deployment:sock-shop:[name=catalogue]:union"
+time="2026-12-09T09:23:02Z" level=error msg="spanContext not present in the context, unable to marshall"
+time="2026-12-09T09:23:02Z" level=info msg="Getting the ENV Variables"
+time="2026-12-09T09:23:02Z" level=info msg="Preparing to run Chaos Experiment: pod-delete"
+time="2026-12-09T09:23:03Z" level=info msg="Started Chaos Experiment Name: pod-delete, with Job Name: pod-delete-wo19of"
+time="2026-12-09T09:23:43Z" level=info msg="Chaos Pod Completed, Experiment Name: pod-delete, with Job Name: pod-delete-wo19of"
+time="2026-12-09T09:23:45Z" level=info msg="Chaos Engine has been updated with result, Experiment Name: pod-delete"
+time="2026-12-09T09:23:45Z" level=info msg="[skip]: skipping the job deletion as jobCleanUpPolicy is set to {retain}"

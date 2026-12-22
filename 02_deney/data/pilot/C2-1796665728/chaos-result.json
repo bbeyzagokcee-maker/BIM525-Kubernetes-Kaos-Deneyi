@@ -1,0 +1,66 @@
+{
+    "apiVersion": "chaos-mesh.org/v1alpha1",
+    "kind": "PodChaos",
+    "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "finalizers": [
+            "chaos-mesh/records"
+        ],
+        "generation": 6,
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22048",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+    },
+    "spec": {
+        "action": "pod-kill",
+        "mode": "one",
+        "selector": {
+            "labelSelectors": {
+                "name": "catalogue"
+            },
+            "namespaces": [
+                "sock-shop"
+            ]
+        }
+    },
+    "status": {
+        "conditions": [
+            {
+                "status": "True",
+                "type": "Selected"
+            },
+            {
+                "status": "True",
+                "type": "AllInjected"
+            },
+            {
+                "status": "False",
+                "type": "AllRecovered"
+            },
+            {
+                "status": "False",
+                "type": "Paused"
+            }
+        ],
+        "experiment": {
+            "containerRecords": [
+                {
+                    "events": [
+                        {
+                            "operation": "Apply",
+                            "timestamp": "2026-12-07T17:50:18Z",
+                            "type": "Succeeded"
+                        }
+                    ],
+                    "id": "sock-shop/catalogue-78fdb4dcfd-t4szs",
+                    "injectedCount": 1,
+                    "phase": "Injected",
+                    "recoveredCount": 0,
+                    "selectorKey": "."
+                }
+            ],
+            "desiredPhase": "Run"
+        }
+    }
+}

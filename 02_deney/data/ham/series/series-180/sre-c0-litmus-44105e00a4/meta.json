@@ -1,0 +1,23 @@
+{
+  "run_id": "sre-c0-litmus-44105e00a4",
+  "index": 2,
+  "config": "C0",
+  "tool": "litmus",
+  "rep": 1,
+  "service": "catalogue",
+  "rate": 50,
+  "baseline_s": 90,
+  "observe_s": 270,
+  "duration_s": 480,
+  "cooldown_s": 60,
+  "started": "2026-12-08T07:16:26.569050+00:00",
+  "status": "failed",
+  "trigger_epoch": 1796714282.2646375,
+  "injection_epoch": 1796714294.0,
+  "target_pod": "catalogue-84684449c7-68nfr",
+  "replacement": "catalogue-84684449c7-n7vr9",
+  "pod_ready_time": "2026-12-08T07:21:16Z",
+  "pod_recovery_s": 182.0,
+  "error": "Incomplete observation or dropped iterations: baseline=4500, post=13499, dropped=1",
+  "finished": "2026-12-08T07:24:31.591557+00:00"
+}

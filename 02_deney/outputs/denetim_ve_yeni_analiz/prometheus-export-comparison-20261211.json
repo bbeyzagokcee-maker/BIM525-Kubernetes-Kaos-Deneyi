@@ -1,0 +1,12 @@
+{
+  "sample_counts": {
+    "source": 179780,
+    "csv": 179780,
+    "xlsx": 179780
+  },
+  "mismatch_count": 0,
+  "mismatch_fields": {},
+  "examples": [],
+  "numeric_tolerance": "relative 1e-12; absolute 1e-9",
+  "coverage": "all rows and 12 columns, source vs CSV and XLSX in saved order"
+}

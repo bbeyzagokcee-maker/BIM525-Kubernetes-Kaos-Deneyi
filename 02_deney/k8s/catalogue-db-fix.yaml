@@ -1,0 +1,15 @@
+spec:
+  strategy:
+    type: Recreate
+    rollingUpdate: null
+  template:
+    spec:
+      containers:
+        - name: catalogue-db
+          command:
+            - /bin/sh
+            - -c
+          args:
+            - |
+              ulimit -n 8192 || exit 1
+              exec /usr/local/bin/docker-entrypoint.sh mysqld

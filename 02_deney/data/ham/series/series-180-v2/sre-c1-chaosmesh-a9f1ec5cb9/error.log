@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/babico/Downloads/chaos_deney_deposu/scripts/run_experiment.py", line 166, in run
+    pp=pods(d); append(d/'pods-timeline.jsonl',dict(time=stamp(),pods=[podinfo(x) for x in pp])); host(d); last_poll=elapsed
+  File "/home/babico/Downloads/chaos_deney_deposu/scripts/run_experiment.py", line 42, in pods
+    def pods(d): return get(d, 'pods', '-l', 'name=catalogue')['items']
+                        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/babico/Downloads/chaos_deney_deposu/scripts/run_experiment.py", line 39, in get
+    out = cmd(d, K+['get', *args, '-o', 'json'], check=check)
+  File "/home/babico/Downloads/chaos_deney_deposu/scripts/run_experiment.py", line 29, in cmd
+    p = subprocess.run(args, cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+  File "/home/babico/.pyenv/versions/3.14.5/lib/python3.14/subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/babico/.pyenv/versions/3.14.5/lib/python3.14/subprocess.py", line 1221, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/babico/.pyenv/versions/3.14.5/lib/python3.14/subprocess.py", line 2154, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/babico/.pyenv/versions/3.14.5/lib/python3.14/subprocess.py", line 1268, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['kubectl', '--context', 'kind-sre-lab', '-n', 'sock-shop', 'get', 'pods', '-l', 'name=catalogue', '-o', 'json']' timed out after 45 seconds

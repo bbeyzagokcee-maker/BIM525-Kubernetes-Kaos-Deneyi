@@ -1,0 +1,22 @@
+{"time": "2026-12-09T05:53:03.964463+00:00", "event": "configure"}
+{"time": "2026-12-09T05:53:04.464626+00:00", "event": "load_started", "epoch": 1796795584.4646208}
+{"time": "2026-12-09T05:53:34.825177+00:00", "event": "progress", "elapsed_s": 30.4}
+{"time": "2026-12-09T05:54:05.155936+00:00", "event": "progress", "elapsed_s": 60.7}
+{"time": "2026-12-09T05:54:35.509969+00:00", "event": "progress", "elapsed_s": 91.0}
+{"time": "2026-12-09T05:54:39.579547+00:00", "event": "trigger_requested", "epoch": 1796795679.5795436}
+{"time": "2026-12-09T05:54:41.747635+00:00", "event": "injection_confirmed", "epoch": 1796795679.0, "target": "catalogue-84684449c7-5sct7"}
+{"time": "2026-12-09T05:55:05.598825+00:00", "event": "progress", "elapsed_s": 121.1}
+{"time": "2026-12-09T05:55:35.929918+00:00", "event": "progress", "elapsed_s": 151.5}
+{"time": "2026-12-09T05:56:06.268102+00:00", "event": "progress", "elapsed_s": 181.8}
+{"time": "2026-12-09T05:56:36.587423+00:00", "event": "progress", "elapsed_s": 212.1}
+{"time": "2026-12-09T05:57:06.903116+00:00", "event": "progress", "elapsed_s": 242.4}
+{"time": "2026-12-09T05:57:37.270397+00:00", "event": "progress", "elapsed_s": 272.8}
+{"time": "2026-12-09T05:58:07.581780+00:00", "event": "progress", "elapsed_s": 303.1}
+{"time": "2026-12-09T05:58:37.890669+00:00", "event": "progress", "elapsed_s": 333.4}
+{"time": "2026-12-09T05:59:08.247685+00:00", "event": "progress", "elapsed_s": 363.8}
+{"time": "2026-12-09T05:59:38.577978+00:00", "event": "progress", "elapsed_s": 394.1}
+{"time": "2026-12-09T06:00:08.934453+00:00", "event": "progress", "elapsed_s": 424.5}
+{"time": "2026-12-09T06:00:39.255831+00:00", "event": "progress", "elapsed_s": 454.8}
+{"time": "2026-12-09T06:01:05.137436+00:00", "event": "load_finished", "epoch": 1796796065.1374147}
+{"time": "2026-12-09T06:01:06.402804+00:00", "event": "validated"}
+{"time": "2026-12-09T06:01:06.539998+00:00", "event": "cooldown"}

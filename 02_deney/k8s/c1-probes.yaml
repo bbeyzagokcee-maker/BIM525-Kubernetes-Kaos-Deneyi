@@ -1,0 +1,19 @@
+# C1: readiness/liveness yoklamaları + kaynak istek/limitleri (örnek: carts; her servis için port/yol uyarlanmalı)
+# Uygulama: scripts/deney/apply_config.sh C1
+spec:
+  template:
+    spec:
+      containers:
+        - name: ${SERVICE}
+          readinessProbe:
+            httpGet: {path: ${HEALTH_PATH}, port: ${PORT}}
+            initialDelaySeconds: 5
+            periodSeconds: 2
+            failureThreshold: 2
+          livenessProbe:
+            httpGet: {path: ${HEALTH_PATH}, port: ${PORT}}
+            initialDelaySeconds: 30
+            periodSeconds: 5
+          resources:
+            requests: {cpu: 100m, memory: 200Mi}
+            limits:   {cpu: 500m, memory: 500Mi}

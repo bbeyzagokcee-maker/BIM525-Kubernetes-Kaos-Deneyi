@@ -1,0 +1,46 @@
+{
+  "apiVersion": "litmuschaos.io/v1alpha1",
+  "kind": "ChaosResult",
+  "metadata": {
+    "creationTimestamp": "2026-12-09T05:33:35Z",
+    "generation": 2,
+    "labels": {
+      "app.kubernetes.io/component": "experiment-job",
+      "app.kubernetes.io/part-of": "litmus",
+      "app.kubernetes.io/version": "3.31.0",
+      "batch.kubernetes.io/controller-uid": "04e41767-33dd-4891-a63d-7104ccb4431c",
+      "batch.kubernetes.io/job-name": "pod-delete-ngyazs",
+      "chaosUID": "035c10f3-e46d-40a1-8a5b-1c8fdfda3fc4",
+      "controller-uid": "04e41767-33dd-4891-a63d-7104ccb4431c",
+      "job-name": "pod-delete-ngyazs",
+      "name": "pod-delete"
+    },
+    "name": "sre-c2-litmus-09f8c5c70d-pod-delete",
+    "namespace": "sock-shop",
+    "resourceVersion": "388227",
+    "uid": "82dac0de-bd86-454b-9b23-b8c9ab0e97eb"
+  },
+  "spec": {
+    "engine": "sre-c2-litmus-09f8c5c70d",
+    "experiment": "pod-delete"
+  },
+  "status": {
+    "experimentStatus": {
+      "phase": "Completed",
+      "probeSuccessPercentage": "100",
+      "verdict": "Pass"
+    },
+    "history": {
+      "failedRuns": 0,
+      "passedRuns": 1,
+      "stoppedRuns": 0,
+      "targets": [
+        {
+          "chaosStatus": "targeted",
+          "kind": "deployment",
+          "name": "catalogue"
+        }
+      ]
+    }
+  }
+}

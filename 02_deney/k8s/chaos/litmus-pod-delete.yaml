@@ -1,0 +1,22 @@
+# LitmusChaos çapraz doğrulama (araç etkisi kontrolü). Önce pod-delete ChaosExperiment kurulmalı.
+apiVersion: litmuschaos.io/v1alpha1
+kind: ChaosEngine
+metadata:
+  name: litmus-kill-${SERVICE}
+  namespace: sock-shop
+spec:
+  engineState: active
+  appinfo:
+    appns: sock-shop
+    applabel: name=${SERVICE}
+    appkind: deployment
+  chaosServiceAccount: pod-delete-sa
+  experiments:
+    - name: pod-delete
+      spec:
+        components:
+          env:
+            - {name: TOTAL_CHAOS_DURATION, value: "5"}
+            - {name: CHAOS_INTERVAL, value: "5"}
+            - {name: FORCE, value: "true"}
+            - {name: PODS_AFFECTED_PERC, value: "100"}

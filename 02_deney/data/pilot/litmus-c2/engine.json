@@ -1,0 +1,72 @@
+{
+    "apiVersion": "litmuschaos.io/v1alpha1",
+    "kind": "ChaosEngine",
+    "metadata": {
+        "creationTimestamp": "2026-12-07T17:25:20Z",
+        "finalizers": [
+            "chaosengine.litmuschaos.io/finalizer"
+        ],
+        "generation": 12,
+        "name": "litmus-catalogue-pilot",
+        "namespace": "sock-shop",
+        "resourceVersion": "17800",
+        "uid": "8ef75052-fd65-4d11-815b-923072c21931"
+    },
+    "spec": {
+        "appinfo": {
+            "appkind": "deployment",
+            "applabel": "name=catalogue",
+            "appns": "sock-shop"
+        },
+        "chaosServiceAccount": "pod-delete-sa",
+        "components": {
+            "runner": {
+                "resources": {}
+            }
+        },
+        "engineState": "stop",
+        "experiments": [
+            {
+                "name": "pod-delete",
+                "spec": {
+                    "components": {
+                        "env": [
+                            {
+                                "name": "TOTAL_CHAOS_DURATION",
+                                "value": "10"
+                            },
+                            {
+                                "name": "CHAOS_INTERVAL",
+                                "value": "10"
+                            },
+                            {
+                                "name": "PODS_AFFECTED_PERC",
+                                "value": "0"
+                            },
+                            {
+                                "name": "FORCE",
+                                "value": "true"
+                            }
+                        ],
+                        "resources": {},
+                        "statusCheckTimeouts": {}
+                    }
+                }
+            }
+        ],
+        "jobCleanUpPolicy": "retain"
+    },
+    "status": {
+        "engineStatus": "completed",
+        "experiments": [
+            {
+                "experimentPod": "pod-delete-en0u5w-w74zj",
+                "lastUpdateTime": "2026-12-07T17:26:41Z",
+                "name": "pod-delete",
+                "runner": "litmus-catalogue-pilot-runner",
+                "status": "Completed",
+                "verdict": "Pass"
+            }
+        ]
+    }
+}

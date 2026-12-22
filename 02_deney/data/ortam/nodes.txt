@@ -1,0 +1,5 @@
+NAME                    STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION              CONTAINER-RUNTIME
+sre-lab-control-plane   Ready    control-plane   36m   v1.37.0   172.22.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.17.0-41-generic (amd64)   containerd://2.3.4
+sre-lab-worker          Ready    <none>          36m   v1.37.0   172.22.0.2    <none>        Debian GNU/Linux 13 (trixie)   6.17.0-41-generic (amd64)   containerd://2.3.4
+sre-lab-worker2         Ready    <none>          36m   v1.37.0   172.22.0.3    <none>        Debian GNU/Linux 13 (trixie)   6.17.0-41-generic (amd64)   containerd://2.3.4
+sre-lab-worker3         Ready    <none>          36m   v1.37.0   172.22.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.17.0-41-generic (amd64)   containerd://2.3.4

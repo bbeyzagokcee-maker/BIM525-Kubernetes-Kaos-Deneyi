@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/babico/Downloads/chaos_deney_deposu/scripts/run_experiment.py", line 195, in run
+    write(d/'events-after.json',get(d,'events')); meta.update(summarize(d,t0)); prom_export(d,start,end)
+                                                              ~~~~~~~~~^^^^^^
+  File "/home/babico/Downloads/chaos_deney_deposu/scripts/run_experiment.py", line 129, in summarize
+    raise RuntimeError(f'Incomplete observation or dropped iterations: baseline={len(b)}, post={len(a)}, dropped={dropped}')
+RuntimeError: Incomplete observation or dropped iterations: baseline=4500, post=13499, dropped=1

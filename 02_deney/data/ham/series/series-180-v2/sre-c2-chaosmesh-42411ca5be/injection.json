@@ -1,0 +1,21 @@
+{
+  "apiVersion": "chaos-mesh.org/v1alpha1",
+  "kind": "PodChaos",
+  "metadata": {
+    "name": "sre-c2-chaosmesh-42411ca5be",
+    "namespace": "sock-shop"
+  },
+  "spec": {
+    "action": "pod-kill",
+    "mode": "one",
+    "gracePeriod": 0,
+    "selector": {
+      "namespaces": [
+        "sock-shop"
+      ],
+      "labelSelectors": {
+        "name": "catalogue"
+      }
+    }
+  }
+}

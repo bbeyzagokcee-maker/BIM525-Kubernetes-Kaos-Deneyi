@@ -1,0 +1,9 @@
+{
+  "group_mismatches": [],
+  "audited_runs": 180,
+  "matched_workbook_rows": 180,
+  "missing_workbook_runs": [],
+  "mismatch_count": 0,
+  "mismatches": [],
+  "scope": "Run_Results selected fields and three Group_Summary means only; not chart pixels or all workbook formulas."
+}

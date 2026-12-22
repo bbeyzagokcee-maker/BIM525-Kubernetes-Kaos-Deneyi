@@ -1,0 +1,17 @@
+time="2026-12-09T10:33:16Z" level=info msg="Experiment Name: pod-delete"
+time="2026-12-09T10:33:16Z" level=info msg="[PreReq]: Getting the ENV for the pod-delete experiment"
+time="2026-12-09T10:33:18Z" level=info msg="[PreReq]: Updating the chaos result of pod-delete experiment (SOT)"
+time="2026-12-09T10:33:24Z" level=info msg="The application information is as follows" Targets="[{namespace: sock-shop, kind: deployment, labels: [name=catalogue]}]" Chaos Duration=10
+time="2026-12-09T10:33:24Z" level=info msg="[Info]: The chaos tunables are:" PodsAffectedPerc=0 Sequence=parallel
+time="2026-12-09T10:33:24Z" level=info msg="[Chaos]:Number of pods targeted: 1"
+time="2026-12-09T10:33:24Z" level=info msg="Target pods list for chaos, [catalogue-6864557c67-4fh7w]"
+time="2026-12-09T10:33:24Z" level=info msg="[Info]: Killing the following pods" PodName=catalogue-6864557c67-4fh7w
+time="2026-12-09T10:33:25Z" level=info msg="[Wait]: Wait for the chaos interval 10s"
+time="2026-12-09T10:33:35Z" level=info msg="[Status]: Verification for the recreation of application pod"
+time="2026-12-09T10:33:37Z" level=info msg="[Status]: Checking whether application containers are in ready state"
+time="2026-12-09T10:33:37Z" level=info msg="[Status]: The Container status are as follows" container=catalogue Pod=catalogue-6864557c67-mdcnq Readiness=true
+time="2026-12-09T10:33:39Z" level=info msg="[Status]: Checking whether application pods are in running state"
+time="2026-12-09T10:33:39Z" level=info msg="[Status]: The status of Pods are as follows" Pod=catalogue-6864557c67-mdcnq Status=Running
+time="2026-12-09T10:33:41Z" level=info msg="[Completion]: pod-delete chaos is done"
+time="2026-12-09T10:33:41Z" level=info msg="[Confirmation]: pod-delete chaos has been injected successfully"
+time="2026-12-09T10:33:41Z" level=info msg="[The End]: Updating the chaos result of pod-delete experiment (EOT)"

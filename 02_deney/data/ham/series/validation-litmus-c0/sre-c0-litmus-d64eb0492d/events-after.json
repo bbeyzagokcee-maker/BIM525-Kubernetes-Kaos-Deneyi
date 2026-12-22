@@ -1,0 +1,3735 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:24Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosResult",
+        "name": "sre-c0-litmus-d64eb0492d-pod-delete",
+        "namespace": "sock-shop",
+        "uid": "ccd439d7-038f-4a75-a543-b238e0424470"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:24Z",
+      "message": "experiment: pod-delete, Result: Awaited",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:24Z",
+        "name": "Awaitedpod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "28916",
+        "uid": "71538d6d-7e2d-494c-a9a9-803208ce85bc"
+      },
+      "reason": "Awaited",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "pod-delete-4py2ws-7jj7k"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:24Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:24Z",
+      "message": "Injecting pod-delete chaos on application pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:24Z",
+        "name": "ChaosInjectpod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "28918",
+        "uid": "a44b0fd5-664a-4af3-8026-bb67a30435a0"
+      },
+      "reason": "ChaosInject",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "pod-delete-4py2ws-7jj7k"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:14Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:14Z",
+      "message": "Experiment resources validated for Chaos Experiment: pod-delete",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:14Z",
+        "name": "ExperimentDependencyCheckpod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "28870",
+        "uid": "c33cc6bf-15ab-411f-aaff-f91205ea547f"
+      },
+      "reason": "ExperimentDependencyCheck",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "sre-c0-litmus-d64eb0492d-runner"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:33:48Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:33:48Z",
+      "message": "Experiment Job pod-delete-4py2ws will be retained",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:33:48Z",
+        "name": "ExperimentJobCleanUppod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "29546",
+        "uid": "7d94a52a-02aa-4d10-882f-604f726ee890"
+      },
+      "reason": "ExperimentJobCleanUp",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "sre-c0-litmus-d64eb0492d-runner"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:14Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:14Z",
+      "message": "Experiment Job pod-delete-4py2ws for Chaos Experiment: pod-delete",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:14Z",
+        "name": "ExperimentJobCreatepod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "28872",
+        "uid": "e5dcf593-d8fa-4517-971e-83a0990bde07"
+      },
+      "reason": "ExperimentJobCreate",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "sre-c0-litmus-d64eb0492d-runner"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:33:39Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosResult",
+        "name": "sre-c0-litmus-d64eb0492d-pod-delete",
+        "namespace": "sock-shop",
+        "uid": "ccd439d7-038f-4a75-a543-b238e0424470"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:33:39Z",
+      "message": "experiment: pod-delete, Result: Pass",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:33:39Z",
+        "name": "Passpod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "29512",
+        "uid": "12a05d4f-d27d-4ae7-bab3-c3f1b657acaa"
+      },
+      "reason": "Pass",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "pod-delete-4py2ws-7jj7k"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:33:31Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:33:31Z",
+      "message": "Skipped the default checks",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:33:31Z",
+        "name": "PostChaosCheckpod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "29486",
+        "uid": "030441e9-621f-4005-800b-9bbc2e8eda18"
+      },
+      "reason": "PostChaosCheck",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "pod-delete-4py2ws-7jj7k"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:24Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:24Z",
+      "message": "Skipped the default checks",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:24Z",
+        "name": "PreChaosCheckpod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "28917",
+        "uid": "1a43448c-9289-4563-bb4c-a43c0b83d374"
+      },
+      "reason": "PreChaosCheck",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "pod-delete-4py2ws-7jj7k"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:33:39Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:33:39Z",
+      "message": "pod-delete experiment has been Passed",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:33:39Z",
+        "name": "Summarypod-delete32ee5d90-a436-4fc4-ac1f-0420905b0a39",
+        "namespace": "sock-shop",
+        "resourceVersion": "29513",
+        "uid": "e3a4c754-3a15-4b9d-a181-571745f02974"
+      },
+      "reason": "Summary",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "pod-delete-4py2ws-7jj7k"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:50Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-cpphj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24321",
+        "uid": "419ff3e6-0707-44ac-af10-03ed98a684ad"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:50Z",
+      "message": "Successfully assigned sock-shop/catalogue-74c5dfc6d8-cpphj to sre-lab-worker2",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:50Z",
+        "name": "catalogue-74c5dfc6d8-cpphj.18ef0ac81a5396ff",
+        "namespace": "sock-shop",
+        "resourceVersion": "24327",
+        "uid": "59c24af4-7c3e-48ea-92a2-17586f3d7972"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:51Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-cpphj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24326",
+        "uid": "419ff3e6-0707-44ac-af10-03ed98a684ad"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:51Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:51Z",
+        "name": "catalogue-74c5dfc6d8-cpphj.18ef0ac836fe2e18",
+        "namespace": "sock-shop",
+        "resourceVersion": "24333",
+        "uid": "52785723-16dc-430d-bf2c-25f4e196807e"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:51Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-cpphj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24326",
+        "uid": "419ff3e6-0707-44ac-af10-03ed98a684ad"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:51Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:51Z",
+        "name": "catalogue-74c5dfc6d8-cpphj.18ef0ac83a09dd0f",
+        "namespace": "sock-shop",
+        "resourceVersion": "24336",
+        "uid": "bde0aa03-fe3f-4d37-9be1-da3cf8ab0e3e"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:51Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-cpphj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24326",
+        "uid": "419ff3e6-0707-44ac-af10-03ed98a684ad"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:51Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:51Z",
+        "name": "catalogue-74c5dfc6d8-cpphj.18ef0ac83db21ff4",
+        "namespace": "sock-shop",
+        "resourceVersion": "24337",
+        "uid": "bfc1894a-f991-4c0a-ae27-a0a91bdeefd6"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:08:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-cpphj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24326",
+        "uid": "419ff3e6-0707-44ac-af10-03ed98a684ad"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:08:20Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:08:20Z",
+        "name": "catalogue-74c5dfc6d8-cpphj.18ef0b06cc42a06e",
+        "namespace": "sock-shop",
+        "resourceVersion": "25244",
+        "uid": "166d2ae3-5441-4744-bf0e-cc3ee18578a7"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:08:21Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-cpphj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24326",
+        "uid": "419ff3e6-0707-44ac-af10-03ed98a684ad"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:08:21Z",
+      "message": "Readiness probe failed: Get \"http://10.244.2.22:80/health\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:08:21Z",
+        "name": "catalogue-74c5dfc6d8-cpphj.18ef0b070f4e4e59",
+        "namespace": "sock-shop",
+        "resourceVersion": "25255",
+        "uid": "475a42df-8bb6-465b-ab99-c898fe654b66"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-r6lzq",
+        "namespace": "sock-shop",
+        "resourceVersion": "24434",
+        "uid": "1088eee3-5d55-460e-a34e-b0d3166926e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:01Z",
+      "message": "Successfully assigned sock-shop/catalogue-74c5dfc6d8-r6lzq to sre-lab-worker",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:01Z",
+        "name": "catalogue-74c5dfc6d8-r6lzq.18ef0acaaee480cf",
+        "namespace": "sock-shop",
+        "resourceVersion": "24440",
+        "uid": "37466a4b-043f-401a-85e1-96aeab3c996a"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-r6lzq",
+        "namespace": "sock-shop",
+        "resourceVersion": "24437",
+        "uid": "1088eee3-5d55-460e-a34e-b0d3166926e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:02Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:02Z",
+        "name": "catalogue-74c5dfc6d8-r6lzq.18ef0acaca729fa4",
+        "namespace": "sock-shop",
+        "resourceVersion": "24448",
+        "uid": "6271f10d-7f9b-48d2-91fe-2cb1efb72e21"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-r6lzq",
+        "namespace": "sock-shop",
+        "resourceVersion": "24437",
+        "uid": "1088eee3-5d55-460e-a34e-b0d3166926e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:02Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:02Z",
+        "name": "catalogue-74c5dfc6d8-r6lzq.18ef0acacd25306e",
+        "namespace": "sock-shop",
+        "resourceVersion": "24450",
+        "uid": "0ecdd2af-9094-4049-8157-60e3ece2305d"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-r6lzq",
+        "namespace": "sock-shop",
+        "resourceVersion": "24437",
+        "uid": "1088eee3-5d55-460e-a34e-b0d3166926e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:02Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:02Z",
+        "name": "catalogue-74c5dfc6d8-r6lzq.18ef0acad078e81b",
+        "namespace": "sock-shop",
+        "resourceVersion": "24451",
+        "uid": "90d32695-4721-4e88-a5d9-e06b021d1a7e"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-r6lzq",
+        "namespace": "sock-shop",
+        "resourceVersion": "24437",
+        "uid": "1088eee3-5d55-460e-a34e-b0d3166926e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-74c5dfc6d8-r6lzq.18ef0adce49c0ddf",
+        "namespace": "sock-shop",
+        "resourceVersion": "24701",
+        "uid": "419be1e2-53a8-48bc-97bb-ffebcc61e4c0"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-s6tkp",
+        "namespace": "sock-shop",
+        "resourceVersion": "24371",
+        "uid": "362bcc6e-b2c9-4a1b-86f5-d6b46b20054a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Successfully assigned sock-shop/catalogue-74c5dfc6d8-s6tkp to sre-lab-worker3",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-74c5dfc6d8-s6tkp.18ef0ac95eeaf5d1",
+        "namespace": "sock-shop",
+        "resourceVersion": "24378",
+        "uid": "b4ea28d9-0113-4a35-9ad9-a3da08efd657"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-s6tkp",
+        "namespace": "sock-shop",
+        "resourceVersion": "24375",
+        "uid": "362bcc6e-b2c9-4a1b-86f5-d6b46b20054a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-74c5dfc6d8-s6tkp.18ef0ac97c2b42fa",
+        "namespace": "sock-shop",
+        "resourceVersion": "24388",
+        "uid": "91bcbdd7-23a9-4f32-903e-c7e55aab15ac"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-s6tkp",
+        "namespace": "sock-shop",
+        "resourceVersion": "24375",
+        "uid": "362bcc6e-b2c9-4a1b-86f5-d6b46b20054a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-74c5dfc6d8-s6tkp.18ef0ac97eff20fb",
+        "namespace": "sock-shop",
+        "resourceVersion": "24390",
+        "uid": "c4837d25-8800-46a7-9b36-08c47ca3032f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-s6tkp",
+        "namespace": "sock-shop",
+        "resourceVersion": "24375",
+        "uid": "362bcc6e-b2c9-4a1b-86f5-d6b46b20054a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-74c5dfc6d8-s6tkp.18ef0ac982ce1137",
+        "namespace": "sock-shop",
+        "resourceVersion": "24393",
+        "uid": "db122ce5-ea42-4fe0-b8a0-0c01aac4d05d"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-74c5dfc6d8-s6tkp",
+        "namespace": "sock-shop",
+        "resourceVersion": "24375",
+        "uid": "362bcc6e-b2c9-4a1b-86f5-d6b46b20054a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-74c5dfc6d8-s6tkp.18ef0adce4a8dad3",
+        "namespace": "sock-shop",
+        "resourceVersion": "24702",
+        "uid": "a0246a11-cfce-4196-8a6a-5fbbbaa08f00"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:50Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-74c5dfc6d8",
+        "namespace": "sock-shop",
+        "resourceVersion": "24318",
+        "uid": "5086a4b5-d616-476b-8fa2-cbe31b08a072"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:50Z",
+      "message": "Created pod: catalogue-74c5dfc6d8-cpphj",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:50Z",
+        "name": "catalogue-74c5dfc6d8.18ef0ac819d0bddb",
+        "namespace": "sock-shop",
+        "resourceVersion": "24322",
+        "uid": "f58e101e-5853-46dd-af03-c6a9d4937d6e"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-74c5dfc6d8",
+        "namespace": "sock-shop",
+        "resourceVersion": "24368",
+        "uid": "5086a4b5-d616-476b-8fa2-cbe31b08a072"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Created pod: catalogue-74c5dfc6d8-s6tkp",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-74c5dfc6d8.18ef0ac95e7c88cb",
+        "namespace": "sock-shop",
+        "resourceVersion": "24373",
+        "uid": "6932b572-3dd0-4e05-ba9e-6a8793aab4b9"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:01Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-74c5dfc6d8",
+        "namespace": "sock-shop",
+        "resourceVersion": "24429",
+        "uid": "5086a4b5-d616-476b-8fa2-cbe31b08a072"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:01Z",
+      "message": "Created pod: catalogue-74c5dfc6d8-r6lzq",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:01Z",
+        "name": "catalogue-74c5dfc6d8.18ef0acaae78c8f1",
+        "namespace": "sock-shop",
+        "resourceVersion": "24435",
+        "uid": "f2c4a914-ab4f-46cf-b797-2ff9105a9500"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-74c5dfc6d8",
+        "namespace": "sock-shop",
+        "resourceVersion": "24696",
+        "uid": "5086a4b5-d616-476b-8fa2-cbe31b08a072"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Deleted pod: catalogue-74c5dfc6d8-s6tkp",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-74c5dfc6d8.18ef0adce490e661",
+        "namespace": "sock-shop",
+        "resourceVersion": "24714",
+        "uid": "7f34e8f7-74aa-47d4-9439-7a240081459a"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-74c5dfc6d8",
+        "namespace": "sock-shop",
+        "resourceVersion": "24696",
+        "uid": "5086a4b5-d616-476b-8fa2-cbe31b08a072"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Deleted pod: catalogue-74c5dfc6d8-r6lzq",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-74c5dfc6d8.18ef0adce490e849",
+        "namespace": "sock-shop",
+        "resourceVersion": "24703",
+        "uid": "06d71a10-3e86-4989-83c4-cb150a1ee8a0"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:08:20Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-74c5dfc6d8",
+        "namespace": "sock-shop",
+        "resourceVersion": "25236",
+        "uid": "5086a4b5-d616-476b-8fa2-cbe31b08a072"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:08:20Z",
+      "message": "Deleted pod: catalogue-74c5dfc6d8-cpphj",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:08:20Z",
+        "name": "catalogue-74c5dfc6d8.18ef0b06cc3511a6",
+        "namespace": "sock-shop",
+        "resourceVersion": "25240",
+        "uid": "0bc7a32e-d883-4f6f-b2af-dcc28b5f5858"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-2wphx",
+        "namespace": "sock-shop",
+        "resourceVersion": "10803",
+        "uid": "61ba1cf5-1cd8-4206-ae0a-89a4f0106f12"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-78fdb4dcfd-2wphx.18ef0ac95dbc62ad",
+        "namespace": "sock-shop",
+        "resourceVersion": "24367",
+        "uid": "958c66a4-ffc9-4ead-bb08-7f50d948c219"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-57vms",
+        "namespace": "sock-shop",
+        "resourceVersion": "22047",
+        "uid": "e5555d55-a789-47ab-8bc5-212fdc4625c7"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Successfully assigned sock-shop/catalogue-78fdb4dcfd-57vms to sre-lab-worker",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "catalogue-78fdb4dcfd-57vms.18ef0a0b01242d6c",
+        "namespace": "sock-shop",
+        "resourceVersion": "22056",
+        "uid": "85b25f65-957c-4d2b-bffd-bebd37e5b0c7"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:19Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-57vms",
+        "namespace": "sock-shop",
+        "resourceVersion": "22053",
+        "uid": "e5555d55-a789-47ab-8bc5-212fdc4625c7"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:19Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:19Z",
+        "name": "catalogue-78fdb4dcfd-57vms.18ef0a0b20db3fe4",
+        "namespace": "sock-shop",
+        "resourceVersion": "22062",
+        "uid": "bdfc6148-fb36-4768-8b05-af80e7a6eb1c"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:19Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-57vms",
+        "namespace": "sock-shop",
+        "resourceVersion": "22053",
+        "uid": "e5555d55-a789-47ab-8bc5-212fdc4625c7"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:19Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:19Z",
+        "name": "catalogue-78fdb4dcfd-57vms.18ef0a0b23d915ac",
+        "namespace": "sock-shop",
+        "resourceVersion": "22064",
+        "uid": "ccbceee2-0a35-49b2-a1e5-1cfe722a9438"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:19Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-57vms",
+        "namespace": "sock-shop",
+        "resourceVersion": "22053",
+        "uid": "e5555d55-a789-47ab-8bc5-212fdc4625c7"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:19Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:19Z",
+        "name": "catalogue-78fdb4dcfd-57vms.18ef0a0b27bac691",
+        "namespace": "sock-shop",
+        "resourceVersion": "22065",
+        "uid": "6e56482a-551b-49d6-98ca-1c052b027cec"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:07Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-57vms",
+        "namespace": "sock-shop",
+        "resourceVersion": "22053",
+        "uid": "e5555d55-a789-47ab-8bc5-212fdc4625c7"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:07Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:07Z",
+        "name": "catalogue-78fdb4dcfd-57vms.18ef0acbee36e8fb",
+        "namespace": "sock-shop",
+        "resourceVersion": "24488",
+        "uid": "e4758fbc-d095-46c8-983f-7d8ad5e43953"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-5vxmh",
+        "namespace": "sock-shop",
+        "resourceVersion": "17641",
+        "uid": "14fc2127-63c0-4890-b4ec-a6370dc2beab"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:01Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:01Z",
+        "name": "catalogue-78fdb4dcfd-5vxmh.18ef0acaadb7f194",
+        "namespace": "sock-shop",
+        "resourceVersion": "24430",
+        "uid": "f232e356-5aea-4fbd-9796-1ae8fc5d22d6"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-t4szs",
+        "namespace": "sock-shop",
+        "resourceVersion": "10953",
+        "uid": "6449c978-3591-4577-bda8-42a9e4144d41"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "catalogue-78fdb4dcfd-t4szs.18ef0a0afc9b21d2",
+        "namespace": "sock-shop",
+        "resourceVersion": "22045",
+        "uid": "8978c8a9-2445-461a-86da-2f10b28c6ae0"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-78fdb4dcfd-t4szs",
+        "namespace": "sock-shop",
+        "resourceVersion": "10953",
+        "uid": "6449c978-3591-4577-bda8-42a9e4144d41"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Readiness probe failed: Get \"http://10.244.1.15:80/health\": dial tcp 10.244.1.15:80: connect: connection refused",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "catalogue-78fdb4dcfd-t4szs.18ef0a0b0d195cca",
+        "namespace": "sock-shop",
+        "resourceVersion": "22061",
+        "uid": "cddd99db-6207-4598-afec-c981275a2e29"
+      },
+      "reason": "Unhealthy",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-78fdb4dcfd",
+        "namespace": "sock-shop",
+        "resourceVersion": "17679",
+        "uid": "bfb42ab8-70d5-4b5d-9487-f2767ec16739"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Created pod: catalogue-78fdb4dcfd-57vms",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "catalogue-78fdb4dcfd.18ef0a0aff9fff28",
+        "namespace": "sock-shop",
+        "resourceVersion": "22050",
+        "uid": "7779a568-b316-4d48-b60b-8feca1e28b20"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-78fdb4dcfd",
+        "namespace": "sock-shop",
+        "resourceVersion": "24358",
+        "uid": "bfb42ab8-70d5-4b5d-9487-f2767ec16739"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Deleted pod: catalogue-78fdb4dcfd-2wphx",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue-78fdb4dcfd.18ef0ac95daffeca",
+        "namespace": "sock-shop",
+        "resourceVersion": "24362",
+        "uid": "4cc4e244-cdc4-4364-8a89-64040150d9ed"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:01Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-78fdb4dcfd",
+        "namespace": "sock-shop",
+        "resourceVersion": "24420",
+        "uid": "bfb42ab8-70d5-4b5d-9487-f2767ec16739"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:01Z",
+      "message": "Deleted pod: catalogue-78fdb4dcfd-5vxmh",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:01Z",
+        "name": "catalogue-78fdb4dcfd.18ef0acaada72b37",
+        "namespace": "sock-shop",
+        "resourceVersion": "24424",
+        "uid": "96d89306-8de6-4ffa-8324-aad83faca5db"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:07Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-78fdb4dcfd",
+        "namespace": "sock-shop",
+        "resourceVersion": "24479",
+        "uid": "bfb42ab8-70d5-4b5d-9487-f2767ec16739"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:07Z",
+      "message": "Deleted pod: catalogue-78fdb4dcfd-57vms",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:07Z",
+        "name": "catalogue-78fdb4dcfd.18ef0acbee28f164",
+        "namespace": "sock-shop",
+        "resourceVersion": "24486",
+        "uid": "b97d3e3e-d2be-4fb3-bb86-bfa188f55bea"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-8jdn8",
+        "namespace": "sock-shop",
+        "resourceVersion": "26980",
+        "uid": "9b879817-749b-4a23-ad85-8b85e694b5f3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Successfully assigned sock-shop/catalogue-84684449c7-8jdn8 to sre-lab-worker2",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "catalogue-84684449c7-8jdn8.18ef0b9a9434a933",
+        "namespace": "sock-shop",
+        "resourceVersion": "26986",
+        "uid": "06fd4f0b-26e9-4cec-a451-81f5ddd7d716"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:55Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-8jdn8",
+        "namespace": "sock-shop",
+        "resourceVersion": "26983",
+        "uid": "9b879817-749b-4a23-ad85-8b85e694b5f3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:55Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:18:55Z",
+        "name": "catalogue-84684449c7-8jdn8.18ef0b9ab0e4318b",
+        "namespace": "sock-shop",
+        "resourceVersion": "26994",
+        "uid": "3b195be7-eea1-4486-a27d-ec20c27ddbd5"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:55Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-8jdn8",
+        "namespace": "sock-shop",
+        "resourceVersion": "26983",
+        "uid": "9b879817-749b-4a23-ad85-8b85e694b5f3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:55Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:18:55Z",
+        "name": "catalogue-84684449c7-8jdn8.18ef0b9ab1882036",
+        "namespace": "sock-shop",
+        "resourceVersion": "26996",
+        "uid": "45adbb62-8acd-4d46-aec5-2b47d49f7699"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:55Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-8jdn8",
+        "namespace": "sock-shop",
+        "resourceVersion": "26983",
+        "uid": "9b879817-749b-4a23-ad85-8b85e694b5f3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:55Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:18:55Z",
+        "name": "catalogue-84684449c7-8jdn8.18ef0b9ab6abcb49",
+        "namespace": "sock-shop",
+        "resourceVersion": "26998",
+        "uid": "22dcce73-5428-41b4-84c5-147eff9410d6"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:24Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-8jdn8",
+        "namespace": "sock-shop",
+        "resourceVersion": "26983",
+        "uid": "9b879817-749b-4a23-ad85-8b85e694b5f3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:24Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:24Z",
+        "name": "catalogue-84684449c7-8jdn8.18ef0c3b359baf91",
+        "namespace": "sock-shop",
+        "resourceVersion": "28923",
+        "uid": "15bad830-ed3c-436b-ae3d-c0189fd9e1c5"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:24Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-dt2gz",
+        "namespace": "sock-shop",
+        "resourceVersion": "28924",
+        "uid": "50fdc16b-df40-4897-b80e-4c8c958f61e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:24Z",
+      "message": "Successfully assigned sock-shop/catalogue-84684449c7-dt2gz to sre-lab-worker3",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:24Z",
+        "name": "catalogue-84684449c7-dt2gz.18ef0c3b363ae239",
+        "namespace": "sock-shop",
+        "resourceVersion": "28929",
+        "uid": "1af9132c-fcc6-44f9-a9b8-eed38e1c7ba6"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-dt2gz",
+        "namespace": "sock-shop",
+        "resourceVersion": "28928",
+        "uid": "50fdc16b-df40-4897-b80e-4c8c958f61e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:25Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:25Z",
+        "name": "catalogue-84684449c7-dt2gz.18ef0c3b566488d1",
+        "namespace": "sock-shop",
+        "resourceVersion": "28937",
+        "uid": "518ab59b-e910-4ee3-a370-6396f6659462"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-dt2gz",
+        "namespace": "sock-shop",
+        "resourceVersion": "28928",
+        "uid": "50fdc16b-df40-4897-b80e-4c8c958f61e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:25Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:25Z",
+        "name": "catalogue-84684449c7-dt2gz.18ef0c3b5760481d",
+        "namespace": "sock-shop",
+        "resourceVersion": "28939",
+        "uid": "78731a63-a1ea-41c3-b4e0-e2282a68e878"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-dt2gz",
+        "namespace": "sock-shop",
+        "resourceVersion": "28928",
+        "uid": "50fdc16b-df40-4897-b80e-4c8c958f61e4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:25Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:25Z",
+        "name": "catalogue-84684449c7-dt2gz.18ef0c3b5c2d53fa",
+        "namespace": "sock-shop",
+        "resourceVersion": "28940",
+        "uid": "7c811c5b-e13e-4e5b-8a9f-cb8a3fe44bbd"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker3",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker3"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-fgzkj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24712",
+        "uid": "07bfd736-93f5-4d1a-8ea2-791bb0601681"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Successfully assigned sock-shop/catalogue-84684449c7-fgzkj to sre-lab-worker2",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-84684449c7-fgzkj.18ef0adce5b7fc05",
+        "namespace": "sock-shop",
+        "resourceVersion": "24719",
+        "uid": "ac827a28-de6f-4322-9f1f-5601d2343411"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-fgzkj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24716",
+        "uid": "07bfd736-93f5-4d1a-8ea2-791bb0601681"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Container image \"weaveworksdemos/catalogue:0.3.5\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-84684449c7-fgzkj.18ef0add00b5ec2e",
+        "namespace": "sock-shop",
+        "resourceVersion": "24733",
+        "uid": "4fa10875-3f2a-4ac1-b5c1-1ea1f1bd33ae"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-fgzkj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24716",
+        "uid": "07bfd736-93f5-4d1a-8ea2-791bb0601681"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-84684449c7-fgzkj.18ef0add03688693",
+        "namespace": "sock-shop",
+        "resourceVersion": "24735",
+        "uid": "3fe9b5c5-2456-46b4-850c-41ea553bbca8"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-fgzkj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24716",
+        "uid": "07bfd736-93f5-4d1a-8ea2-791bb0601681"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-84684449c7-fgzkj.18ef0add075cad17",
+        "namespace": "sock-shop",
+        "resourceVersion": "24738",
+        "uid": "787ff84f-0d31-4b8b-b369-448919a7dc1d"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue}",
+        "kind": "Pod",
+        "name": "catalogue-84684449c7-fgzkj",
+        "namespace": "sock-shop",
+        "resourceVersion": "24716",
+        "uid": "07bfd736-93f5-4d1a-8ea2-791bb0601681"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Stopping container catalogue",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "catalogue-84684449c7-fgzkj.18ef0b9a93aa4718",
+        "namespace": "sock-shop",
+        "resourceVersion": "26978",
+        "uid": "580a1821-9724-46fa-9905-e746d912a424"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-84684449c7",
+        "namespace": "sock-shop",
+        "resourceVersion": "24700",
+        "uid": "0c284340-1e05-4a6d-8be5-c8a3cbf0c9f2"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Created pod: catalogue-84684449c7-fgzkj",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue-84684449c7.18ef0adce54da4c1",
+        "namespace": "sock-shop",
+        "resourceVersion": "24718",
+        "uid": "9466827c-f7ce-4b9d-9af3-ffc225e2b625"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-84684449c7",
+        "namespace": "sock-shop",
+        "resourceVersion": "25235",
+        "uid": "0c284340-1e05-4a6d-8be5-c8a3cbf0c9f2"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Created pod: catalogue-84684449c7-8jdn8",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "catalogue-84684449c7.18ef0b9a93f4ca7f",
+        "namespace": "sock-shop",
+        "resourceVersion": "26981",
+        "uid": "d6374af1-cd86-4a0c-aefb-5b18558ed818"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:24Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-84684449c7",
+        "namespace": "sock-shop",
+        "resourceVersion": "27497",
+        "uid": "0c284340-1e05-4a6d-8be5-c8a3cbf0c9f2"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:24Z",
+      "message": "Created pod: catalogue-84684449c7-dt2gz",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:24Z",
+        "name": "catalogue-84684449c7.18ef0c3b35d081a8",
+        "namespace": "sock-shop",
+        "resourceVersion": "28925",
+        "uid": "8c1f1261-7f69-479f-b57b-416be53d1bca"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "catalogue-db-57d75574c8-wlcpl",
+        "namespace": "sock-shop",
+        "resourceVersion": "24164",
+        "uid": "e4ca0989-fb81-41d1-9f16-a40f951cca55"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:01Z",
+      "message": "Successfully assigned sock-shop/catalogue-db-57d75574c8-wlcpl to sre-lab-worker",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:01Z",
+        "name": "catalogue-db-57d75574c8-wlcpl.18ef0abc9423d4fd",
+        "namespace": "sock-shop",
+        "resourceVersion": "24170",
+        "uid": "01266f1a-c35f-4711-9234-9eb08f61275c"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue-db}",
+        "kind": "Pod",
+        "name": "catalogue-db-57d75574c8-wlcpl",
+        "namespace": "sock-shop",
+        "resourceVersion": "24168",
+        "uid": "e4ca0989-fb81-41d1-9f16-a40f951cca55"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:01Z",
+      "message": "Container image \"weaveworksdemos/catalogue-db:0.3.0\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:01Z",
+        "name": "catalogue-db-57d75574c8-wlcpl.18ef0abcb03cc020",
+        "namespace": "sock-shop",
+        "resourceVersion": "24173",
+        "uid": "04148e75-9d3d-4989-b742-51e4301a2d0c"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue-db}",
+        "kind": "Pod",
+        "name": "catalogue-db-57d75574c8-wlcpl",
+        "namespace": "sock-shop",
+        "resourceVersion": "24168",
+        "uid": "e4ca0989-fb81-41d1-9f16-a40f951cca55"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:01Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:01Z",
+        "name": "catalogue-db-57d75574c8-wlcpl.18ef0abcb369a6b2",
+        "namespace": "sock-shop",
+        "resourceVersion": "24175",
+        "uid": "0882971e-5393-48ae-9428-faa1c0b67941"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:01Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue-db}",
+        "kind": "Pod",
+        "name": "catalogue-db-57d75574c8-wlcpl",
+        "namespace": "sock-shop",
+        "resourceVersion": "24168",
+        "uid": "e4ca0989-fb81-41d1-9f16-a40f951cca55"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:01Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:01Z",
+        "name": "catalogue-db-57d75574c8-wlcpl.18ef0abcb724967c",
+        "namespace": "sock-shop",
+        "resourceVersion": "24176",
+        "uid": "33bf5b01-2e4b-4c7e-a891-65962e9ee5ad"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:01Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-db-57d75574c8",
+        "namespace": "sock-shop",
+        "resourceVersion": "24161",
+        "uid": "5f3d3d5a-acc4-42a3-9e39-b8addda44361"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:01Z",
+      "message": "Created pod: catalogue-db-57d75574c8-wlcpl",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:01Z",
+        "name": "catalogue-db-57d75574c8.18ef0abc92ef2f7f",
+        "namespace": "sock-shop",
+        "resourceVersion": "24165",
+        "uid": "12f3acf0-8550-4367-8d0e-ee1c222aa9b6"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:02:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{catalogue-db}",
+        "kind": "Pod",
+        "name": "catalogue-db-668b5dc99-bq7vt",
+        "namespace": "sock-shop",
+        "resourceVersion": "902",
+        "uid": "7c859c7e-efdd-4cc8-8b19-b58b4219fc0e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:02:56Z",
+      "message": "Stopping container catalogue-db",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:02:56Z",
+        "name": "catalogue-db-668b5dc99-bq7vt.18ef0abb8be3fcc6",
+        "namespace": "sock-shop",
+        "resourceVersion": "24143",
+        "uid": "e7be8027-448b-4bc8-9486-58b91bb4486e"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:02:56Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "catalogue-db-668b5dc99",
+        "namespace": "sock-shop",
+        "resourceVersion": "24133",
+        "uid": "78265303-c306-462b-9e16-d71e4e94f836"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:02:56Z",
+      "message": "Deleted pod: catalogue-db-668b5dc99-bq7vt",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:02:56Z",
+        "name": "catalogue-db-668b5dc99.18ef0abb8ae98cfe",
+        "namespace": "sock-shop",
+        "resourceVersion": "24137",
+        "uid": "6be076cf-c3f0-438f-a748-f52588567597"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:02:56Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue-db",
+        "namespace": "sock-shop",
+        "resourceVersion": "24132",
+        "uid": "7c6cfb20-4219-4773-bca9-2b5df43f9d52"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:02:56Z",
+      "message": "Scaled down replica set catalogue-db-668b5dc99 from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:02:56Z",
+        "name": "catalogue-db.18ef0abb8a38714b",
+        "namespace": "sock-shop",
+        "resourceVersion": "24136",
+        "uid": "9f36cd8f-cf4d-49ed-a3b3-a764409c8a0d"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:01Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue-db",
+        "namespace": "sock-shop",
+        "resourceVersion": "24142",
+        "uid": "7c6cfb20-4219-4773-bca9-2b5df43f9d52"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:01Z",
+      "message": "Scaled up replica set catalogue-db-57d75574c8 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:01Z",
+        "name": "catalogue-db.18ef0abc9232d5b0",
+        "namespace": "sock-shop",
+        "resourceVersion": "24162",
+        "uid": "df61b3f0-cf4b-480f-9be9-c06bd5729024"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T15:49:24Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24695",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Scaled up replica set catalogue-84684449c7 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue.18ef037212118f47",
+        "namespace": "sock-shop",
+        "resourceVersion": "24709",
+        "uid": "ef170ccb-16f4-4763-82ec-f56ed3dc7654"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:50Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24317",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:50Z",
+      "message": "Scaled up replica set catalogue-74c5dfc6d8 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:50Z",
+        "name": "catalogue.18ef0ac819234d37",
+        "namespace": "sock-shop",
+        "resourceVersion": "24319",
+        "uid": "4f3e6aff-80d8-4c5c-9004-55d568eb919c"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24329",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Scaled down replica set catalogue-78fdb4dcfd from 3 to 2",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue.18ef0ac95d43c93d",
+        "namespace": "sock-shop",
+        "resourceVersion": "24359",
+        "uid": "363b1bed-e186-449f-abbe-19208c0693e2"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:03:56Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24361",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:03:56Z",
+      "message": "Scaled up replica set catalogue-74c5dfc6d8 from 1 to 2",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:03:56Z",
+        "name": "catalogue.18ef0ac95e1e7ad9",
+        "namespace": "sock-shop",
+        "resourceVersion": "24370",
+        "uid": "f4b14dea-1f45-4738-9b79-8db336b6b47f"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:01Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24385",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:01Z",
+      "message": "Scaled down replica set catalogue-78fdb4dcfd from 2 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:01Z",
+        "name": "catalogue.18ef0acaad3b9ef3",
+        "namespace": "sock-shop",
+        "resourceVersion": "24421",
+        "uid": "e022ba93-18ea-4260-ba6c-c60e511b7dc7"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:01Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24385",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:01Z",
+      "message": "Scaled up replica set catalogue-74c5dfc6d8 from 2 to 3",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:01Z",
+        "name": "catalogue.18ef0acaae1c8328",
+        "namespace": "sock-shop",
+        "resourceVersion": "24432",
+        "uid": "bd634da4-f0cf-437d-9f3c-302916016df8"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:04:07Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24447",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:04:07Z",
+      "message": "Scaled down replica set catalogue-78fdb4dcfd from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:04:07Z",
+        "name": "catalogue.18ef0acbedc1128f",
+        "namespace": "sock-shop",
+        "resourceVersion": "24480",
+        "uid": "6459cdb9-7623-4322-b3e2-50dc18f81507"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:05:20Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24693",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:05:20Z",
+      "message": "Scaled down replica set catalogue-74c5dfc6d8 from 3 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:05:20Z",
+        "name": "catalogue.18ef0adce3f77e5b",
+        "namespace": "sock-shop",
+        "resourceVersion": "24697",
+        "uid": "7b6e2046-c80a-4b7d-a1cd-0b62a0d2f278"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:08:20Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "24731",
+        "uid": "c28dc61e-d4e4-41cf-b21e-9d77c476c0b5"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:08:20Z",
+      "message": "Scaled down replica set catalogue-74c5dfc6d8 from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:08:20Z",
+        "name": "catalogue.18ef0b06cbc29c11",
+        "namespace": "sock-shop",
+        "resourceVersion": "25239",
+        "uid": "7fefa909-1eb4-455b-8b21-8a45c860688b"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22032",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Finalizer has been inited",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/type": "finalizer-inited"
+        },
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "kill-catalogue.18ef0a0af750f066",
+        "namespace": "sock-shop",
+        "resourceVersion": "22034",
+        "uid": "f0d8a2d6-289d-418a-b201-36d160c0b409"
+      },
+      "reason": "FinalizerInited",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "initFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22032",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Successfully update finalizer of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "finalizer",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "kill-catalogue.18ef0a0af81e2333",
+        "namespace": "sock-shop",
+        "resourceVersion": "22035",
+        "uid": "b82dd6fc-c6ee-4083-90cb-94045aed094a"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "initFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22033",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Successfully update desiredPhase of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "desiredPhase",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "kill-catalogue.18ef0a0af8ea6f80",
+        "namespace": "sock-shop",
+        "resourceVersion": "22037",
+        "uid": "5aca2c6c-616a-4819-baa2-8b42a5b57724"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "desiredphase"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22038",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Successfully apply chaos for sock-shop/catalogue-78fdb4dcfd-t4szs",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/id": "sock-shop/catalogue-78fdb4dcfd-t4szs",
+          "chaos-mesh.org/type": "applied"
+        },
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "kill-catalogue.18ef0a0afbef3764",
+        "namespace": "sock-shop",
+        "resourceVersion": "22042",
+        "uid": "bf721a62-e9b3-4c68-9933-86eb3a9ec30a"
+      },
+      "reason": "Applied",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:50:18Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22038",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:50:18Z",
+      "message": "Successfully update records of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "records",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T17:50:18Z",
+        "name": "kill-catalogue.18ef0a0afd0d71bb",
+        "namespace": "sock-shop",
+        "resourceVersion": "22046",
+        "uid": "1484d852-e545-4809-b90e-e4fb3a063ba4"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:54:48Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22804",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:54:48Z",
+      "message": "Experiment has been deleted",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/type": "deleted"
+        },
+        "creationTimestamp": "2026-12-07T17:54:48Z",
+        "name": "kill-catalogue.18ef0a49e789a783",
+        "namespace": "sock-shop",
+        "resourceVersion": "22805",
+        "uid": "9d04df62-8b85-4bfd-9ca9-7bb96559a56b"
+      },
+      "reason": "Deleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "desiredphase"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:54:48Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22804",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:54:48Z",
+      "message": "Successfully update desiredPhase of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "desiredPhase",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T17:54:48Z",
+        "name": "kill-catalogue.18ef0a49ea194605",
+        "namespace": "sock-shop",
+        "resourceVersion": "22807",
+        "uid": "94128001-557c-4a0d-802e-793c167d746e"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "desiredphase"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:54:48Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22806",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:54:48Z",
+      "message": "Successfully recover chaos for sock-shop/catalogue-78fdb4dcfd-t4szs",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/id": "sock-shop/catalogue-78fdb4dcfd-t4szs",
+          "chaos-mesh.org/type": "recovered"
+        },
+        "creationTimestamp": "2026-12-07T17:54:48Z",
+        "name": "kill-catalogue.18ef0a49ea1bbb07",
+        "namespace": "sock-shop",
+        "resourceVersion": "22808",
+        "uid": "33b664a2-c57b-4441-978d-9d17722c0832"
+      },
+      "reason": "Recovered",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:54:48Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22806",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:54:48Z",
+      "message": "Successfully update records of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "records",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T17:54:48Z",
+        "name": "kill-catalogue.18ef0a49eac79f83",
+        "namespace": "sock-shop",
+        "resourceVersion": "22810",
+        "uid": "985cb577-9f63-4359-aa53-29bf2fb431e5"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:54:48Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22809",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:54:48Z",
+      "message": "Finalizer has been removed",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/type": "finalizer-removed"
+        },
+        "creationTimestamp": "2026-12-07T17:54:48Z",
+        "name": "kill-catalogue.18ef0a49eac83f19",
+        "namespace": "sock-shop",
+        "resourceVersion": "22811",
+        "uid": "e108a77a-fcb0-4ee2-9718-dd7fd1263ebc"
+      },
+      "reason": "FinalizerInited",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "cleanFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T17:54:48Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "kill-catalogue",
+        "namespace": "sock-shop",
+        "resourceVersion": "22809",
+        "uid": "3731b9a2-3fd1-459c-99e1-9db8adde095e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T17:54:48Z",
+      "message": "Successfully update finalizer of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "finalizer",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T17:54:48Z",
+        "name": "kill-catalogue.18ef0a49ebcdd02d",
+        "namespace": "sock-shop",
+        "resourceVersion": "22813",
+        "uid": "46efc960-8dc2-4551-92ff-a891c0580a76"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "cleanFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:14Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "28873",
+        "uid": "22555d60-2689-4212-b189-a4f9888c51ed"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:14Z",
+      "message": "Successfully assigned sock-shop/pod-delete-4py2ws-7jj7k to sre-lab-worker2",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:14Z",
+        "name": "pod-delete-4py2ws-7jj7k.18ef0c38cb2ae49d",
+        "namespace": "sock-shop",
+        "resourceVersion": "28877",
+        "uid": "7d5b3908-e7f0-40a9-8a1f-67d37574feb9"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:14Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pod-delete-4py2ws}",
+        "kind": "Pod",
+        "name": "pod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "28875",
+        "uid": "22555d60-2689-4212-b189-a4f9888c51ed"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:14Z",
+      "message": "Pulling image \"litmuschaos.docker.scarf.sh/litmuschaos/go-runner:3.31.0\"",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:14Z",
+        "name": "pod-delete-4py2ws-7jj7k.18ef0c38e48099e1",
+        "namespace": "sock-shop",
+        "resourceVersion": "28880",
+        "uid": "fa91ce16-3fdb-4670-a482-464907754c06"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:16Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pod-delete-4py2ws}",
+        "kind": "Pod",
+        "name": "pod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "28875",
+        "uid": "22555d60-2689-4212-b189-a4f9888c51ed"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:16Z",
+      "message": "Successfully pulled image \"litmuschaos.docker.scarf.sh/litmuschaos/go-runner:3.31.0\" in 1.714s (1.714s including waiting). Image size: 447936879 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:16Z",
+        "name": "pod-delete-4py2ws-7jj7k.18ef0c394ab05dda",
+        "namespace": "sock-shop",
+        "resourceVersion": "28885",
+        "uid": "5893b5ef-667d-4276-9c50-ee963bd08087"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:16Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pod-delete-4py2ws}",
+        "kind": "Pod",
+        "name": "pod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "28875",
+        "uid": "22555d60-2689-4212-b189-a4f9888c51ed"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:16Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:16Z",
+        "name": "pod-delete-4py2ws-7jj7k.18ef0c394bb19944",
+        "namespace": "sock-shop",
+        "resourceVersion": "28886",
+        "uid": "be9cafe5-0189-4685-a150-45d76712d8d1"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:16Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pod-delete-4py2ws}",
+        "kind": "Pod",
+        "name": "pod-delete-4py2ws-7jj7k",
+        "namespace": "sock-shop",
+        "resourceVersion": "28875",
+        "uid": "22555d60-2689-4212-b189-a4f9888c51ed"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:16Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:16Z",
+        "name": "pod-delete-4py2ws-7jj7k.18ef0c394f247f69",
+        "namespace": "sock-shop",
+        "resourceVersion": "28888",
+        "uid": "73c27e4e-17d9-4da3-a0c9-354a0fba50f9"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker2",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker2"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:14Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pod-delete-4py2ws",
+        "namespace": "sock-shop",
+        "resourceVersion": "28871",
+        "uid": "05ae2ed6-a438-40ea-ae0e-b2c8cbd4fbbc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:14Z",
+      "message": "Created pod: pod-delete-4py2ws-7jj7k",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:14Z",
+        "name": "pod-delete-4py2ws.18ef0c38caf8b4d9",
+        "namespace": "sock-shop",
+        "resourceVersion": "28874",
+        "uid": "e7c49570-6274-43e4-a573-90b0fd0d1bab"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:33:42Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pod-delete-4py2ws",
+        "namespace": "sock-shop",
+        "resourceVersion": "29521",
+        "uid": "05ae2ed6-a438-40ea-ae0e-b2c8cbd4fbbc"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:33:42Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:33:42Z",
+        "name": "pod-delete-4py2ws.18ef0c6949226739",
+        "namespace": "sock-shop",
+        "resourceVersion": "29524",
+        "uid": "00dccec0-57fc-4040-b68a-77eaea711765"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "26967",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Finalizer has been inited",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/type": "finalizer-inited"
+        },
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0b9a92495e81",
+        "namespace": "sock-shop",
+        "resourceVersion": "26968",
+        "uid": "756dedd9-f8de-4483-a8ee-7715ff97d01b"
+      },
+      "reason": "FinalizerInited",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "initFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "26967",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Successfully update finalizer of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "finalizer",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0b9a92a97e62",
+        "namespace": "sock-shop",
+        "resourceVersion": "26970",
+        "uid": "25725749-cfeb-4cdb-bffc-32a200364956"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "initFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "26969",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Successfully update desiredPhase of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "desiredPhase",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0b9a9306849a",
+        "namespace": "sock-shop",
+        "resourceVersion": "26972",
+        "uid": "5328f954-3aa8-4722-976c-a97a52cec24c"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "desiredphase"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "26973",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Successfully apply chaos for sock-shop/catalogue-84684449c7-fgzkj",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/id": "sock-shop/catalogue-84684449c7-fgzkj",
+          "chaos-mesh.org/type": "applied"
+        },
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0b9a93bcd098",
+        "namespace": "sock-shop",
+        "resourceVersion": "26979",
+        "uid": "fb7f3379-2e92-4ef7-9481-6a2f15e2246e"
+      },
+      "reason": "Applied",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:18:54Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "26973",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:18:54Z",
+      "message": "Successfully update records of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "records",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T18:18:54Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0b9a943a432a",
+        "namespace": "sock-shop",
+        "resourceVersion": "26987",
+        "uid": "ba05fbf2-73ef-4aa0-9fc1-84e6c80b035a"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:25:21Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "28052",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:25:21Z",
+      "message": "Experiment has been deleted",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/type": "deleted"
+        },
+        "creationTimestamp": "2026-12-07T18:25:21Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0bf48ed850e1",
+        "namespace": "sock-shop",
+        "resourceVersion": "28053",
+        "uid": "70656c7b-40e7-40ab-9e04-0c1e1887c3da"
+      },
+      "reason": "Deleted",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "desiredphase"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:25:21Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "28052",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:25:21Z",
+      "message": "Successfully update desiredPhase of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "desiredPhase",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T18:25:21Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0bf48f634682",
+        "namespace": "sock-shop",
+        "resourceVersion": "28055",
+        "uid": "e1da435c-4652-486d-bbd7-1ed9fa84a62c"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "desiredphase"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:25:21Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "28054",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:25:21Z",
+      "message": "Successfully recover chaos for sock-shop/catalogue-84684449c7-fgzkj",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/id": "sock-shop/catalogue-84684449c7-fgzkj",
+          "chaos-mesh.org/type": "recovered"
+        },
+        "creationTimestamp": "2026-12-07T18:25:21Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0bf48f659805",
+        "namespace": "sock-shop",
+        "resourceVersion": "28056",
+        "uid": "d3a7c48f-8299-4240-95ad-729ca8aaeb41"
+      },
+      "reason": "Recovered",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:25:21Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "28054",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:25:21Z",
+      "message": "Successfully update records of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "records",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T18:25:21Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0bf48fa8ce40",
+        "namespace": "sock-shop",
+        "resourceVersion": "28059",
+        "uid": "869018bf-e269-48a4-9917-751b5a90312b"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "records"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:25:21Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "28057",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:25:21Z",
+      "message": "Finalizer has been removed",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/type": "finalizer-removed"
+        },
+        "creationTimestamp": "2026-12-07T18:25:21Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0bf48fa98513",
+        "namespace": "sock-shop",
+        "resourceVersion": "28058",
+        "uid": "8f6f9fa5-c254-4228-9759-3e81d3165e51"
+      },
+      "reason": "FinalizerInited",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "cleanFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:25:21Z",
+      "involvedObject": {
+        "apiVersion": "chaos-mesh.org/v1alpha1",
+        "kind": "PodChaos",
+        "name": "sre-c0-chaosmesh-12dd909ff6",
+        "namespace": "sock-shop",
+        "resourceVersion": "28057",
+        "uid": "169d92c5-96e5-4784-b57f-23edfb8b5c07"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:25:21Z",
+      "message": "Successfully update finalizer of resource",
+      "metadata": {
+        "annotations": {
+          "chaos-mesh.org/field": "finalizer",
+          "chaos-mesh.org/type": "updated"
+        },
+        "creationTimestamp": "2026-12-07T18:25:21Z",
+        "name": "sre-c0-chaosmesh-12dd909ff6.18ef0bf48ff4eee7",
+        "namespace": "sock-shop",
+        "resourceVersion": "28061",
+        "uid": "f631b387-e83b-4947-8979-a742b9aa8c28"
+      },
+      "reason": "Updated",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "cleanFinalizers"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:05Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "sre-c0-litmus-d64eb0492d-runner",
+        "namespace": "sock-shop",
+        "resourceVersion": "28836",
+        "uid": "76b41066-61ad-4a8a-8d50-cb971ff98988"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:05Z",
+      "message": "Successfully assigned sock-shop/sre-c0-litmus-d64eb0492d-runner to sre-lab-worker",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:05Z",
+        "name": "sre-c0-litmus-d64eb0492d-runner.18ef0c36bd3f52d5",
+        "namespace": "sock-shop",
+        "resourceVersion": "28838",
+        "uid": "5e786a0c-1faf-4373-9414-4800c681858e"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:06Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{chaos-runner}",
+        "kind": "Pod",
+        "name": "sre-c0-litmus-d64eb0492d-runner",
+        "namespace": "sock-shop",
+        "resourceVersion": "28837",
+        "uid": "76b41066-61ad-4a8a-8d50-cb971ff98988"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:06Z",
+      "message": "Pulling image \"litmuschaos.docker.scarf.sh/litmuschaos/chaos-runner:3.31.0\"",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:06Z",
+        "name": "sre-c0-litmus-d64eb0492d-runner.18ef0c36d7d001fc",
+        "namespace": "sock-shop",
+        "resourceVersion": "28840",
+        "uid": "b28dd09f-4bdd-4ca8-b38d-d634a1677cb0"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{chaos-runner}",
+        "kind": "Pod",
+        "name": "sre-c0-litmus-d64eb0492d-runner",
+        "namespace": "sock-shop",
+        "resourceVersion": "28837",
+        "uid": "76b41066-61ad-4a8a-8d50-cb971ff98988"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:13Z",
+      "message": "Successfully pulled image \"litmuschaos.docker.scarf.sh/litmuschaos/chaos-runner:3.31.0\" in 7.478s (7.478s including waiting). Image size: 83064916 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:13Z",
+        "name": "sre-c0-litmus-d64eb0492d-runner.18ef0c389591828d",
+        "namespace": "sock-shop",
+        "resourceVersion": "28863",
+        "uid": "6d5fe007-ff81-4c89-bc3a-d7127d5c351c"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{chaos-runner}",
+        "kind": "Pod",
+        "name": "sre-c0-litmus-d64eb0492d-runner",
+        "namespace": "sock-shop",
+        "resourceVersion": "28837",
+        "uid": "76b41066-61ad-4a8a-8d50-cb971ff98988"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:13Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:13Z",
+        "name": "sre-c0-litmus-d64eb0492d-runner.18ef0c389652b281",
+        "namespace": "sock-shop",
+        "resourceVersion": "28864",
+        "uid": "660045f3-49e4-41b8-8294-12958cdf8b90"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{chaos-runner}",
+        "kind": "Pod",
+        "name": "sre-c0-litmus-d64eb0492d-runner",
+        "namespace": "sock-shop",
+        "resourceVersion": "28837",
+        "uid": "76b41066-61ad-4a8a-8d50-cb971ff98988"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:13Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:13Z",
+        "name": "sre-c0-litmus-d64eb0492d-runner.18ef0c38999dc5b3",
+        "namespace": "sock-shop",
+        "resourceVersion": "28865",
+        "uid": "1998b27c-db25-4124-9542-d52809d68430"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "sre-lab-worker",
+      "source": {
+        "component": "kubelet",
+        "host": "sre-lab-worker"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:30:05Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "resourceVersion": "28834",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:30:05Z",
+      "message": "Identifying app under test & launching sre-c0-litmus-d64eb0492d-runner",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:30:05Z",
+        "name": "sre-c0-litmus-d64eb0492d.18ef0c36badb6be0",
+        "namespace": "sock-shop",
+        "resourceVersion": "28835",
+        "uid": "6741831b-456a-4705-b0dc-3a7680f0ad14"
+      },
+      "reason": "ChaosEngineInitialized",
+      "reportingComponent": "chaos-operator",
+      "reportingInstance": "",
+      "source": {
+        "component": "chaos-operator"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-07T18:33:49Z",
+      "involvedObject": {
+        "apiVersion": "litmuschaos.io/v1alpha1",
+        "kind": "ChaosEngine",
+        "name": "sre-c0-litmus-d64eb0492d",
+        "namespace": "sock-shop",
+        "resourceVersion": "29551",
+        "uid": "32ee5d90-a436-4fc4-ac1f-0420905b0a39"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-07T18:33:49Z",
+      "message": "ChaosEngine completed, will delete or retain the resources according to jobCleanUpPolicy",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T18:33:49Z",
+        "name": "sre-c0-litmus-d64eb0492d.18ef0c6aea7aec8d",
+        "namespace": "sock-shop",
+        "resourceVersion": "29552",
+        "uid": "142c8c3f-e5c6-4266-bd3c-3faee35f999a"
+      },
+      "reason": "ChaosEngineCompleted",
+      "reportingComponent": "chaos-operator",
+      "reportingInstance": "",
+      "source": {
+        "component": "chaos-operator"
+      },
+      "type": "Normal"
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

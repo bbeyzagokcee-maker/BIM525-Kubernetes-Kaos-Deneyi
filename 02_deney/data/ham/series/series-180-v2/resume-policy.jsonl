@@ -1,0 +1,1 @@
+{"time": "2026-12-08T10:36:09.913104+00:00", "version": "v3", "helper_sha256": "4df1ffc539611daafd0f96aae2b366896f56e7ae4595858ecb2a3e0d1d6469e2", "read_attempts": 3, "request_timeout_s": 12, "process_timeout_s": 18, "measurement_rules": "unchanged", "max_run_retries_per_invocation": 3}

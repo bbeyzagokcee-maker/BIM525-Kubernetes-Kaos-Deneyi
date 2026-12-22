@@ -1,0 +1,47 @@
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+┌─(~/Downloads/chaos_deney_deposu)───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)───────────────────────────────────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)───────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)───────────────────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)──────────────────────────────────────────────────┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(19:26:37)──> SERVICE=catalogue envsubst '${SERVICE}' \                                   ──(Mon,Dec07)─┘
+  < chaos/podchaos-template.yaml \
+  > data/pilot/injection.yaml
+
+date +%s.%N | tee data/pilot/injection-time.txt
+
+kubectl --context kind-sre-lab apply \
+  -f data/pilot/injection.yaml
+1796660800.601194160
+podchaos.chaos-mesh.org/kill-catalogue created
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(19:26:40)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──>                                                                             ──(Mon,Dec07)─┘
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(20:23:52)──> date +%s.%N > data/pilot/litmus-c2/injection-time.txt                       ──(Mon,Dec07)─┘
+
+kubectl -n sock-shop create \
+  -f chaos/litmus-single-delete.yaml
+
+kubectl -n sock-shop get chaosengine,chaosresult -w
+chaosengine.litmuschaos.io/litmus-catalogue-pilot created
+error: you may only specify a single resource type
+┌─(~/Downloads/chaos_deney_deposu)─────────────────────────────────────────────────────(babico@ngx:pts/4)─┐
+└─(21:29:43)──>                                                                                                                                                           1 ↵ ──(Mon,Dec07)─┘
+
+

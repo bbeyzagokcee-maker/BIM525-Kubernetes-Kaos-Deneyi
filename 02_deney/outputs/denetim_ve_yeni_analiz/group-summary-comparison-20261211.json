@@ -1,0 +1,7 @@
+{
+  "run_rows": 180,
+  "groups": 6,
+  "group_values_checked": 90,
+  "mismatches": [],
+  "scope": "Group_Summary vs Run_Results, sample standard deviation; run fields not all independently verified by this check"
+}
